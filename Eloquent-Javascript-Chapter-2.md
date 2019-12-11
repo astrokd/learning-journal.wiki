@@ -14,3 +14,6 @@ Valid names for bindings are anything as long is it doesn't start with a digit a
 An **environment** is a collection of bindings, there are default bindings in any environment that are part of the language standard.  A lot of these binds are _functions_.
 
 A **Function** is a piece of a program wrapped in a value.
+
+Executing a function is called _invoking_, _calling_ or _applying_ it.  Values given to a functions are called _arguments_.
+
