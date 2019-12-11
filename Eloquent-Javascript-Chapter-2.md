@@ -17,4 +17,6 @@ A **Function** is a piece of a program wrapped in a value.
 
 Executing a function is called _invoking_, _calling_ or _applying_ it.  Values given to a functions are called _arguments_.
 
-Some functions product **side effects** like writing text to screen others produce a value this is said to _return_ a value. 
+Some functions product **side effects** like writing text to screen, others produce a value this is said to _return_ a value. Anything that produces a value is an expression.
+
+Conditional Execution is created with the if keyword.
