@@ -1,4 +1,6 @@
-###[Chapter 1](https://eloquentjavascript.net/01_values.html)
+### Chap 1
+[Chapter 1 webpage](https://eloquentjavascript.net/01_values.html)
+
 JavaScript uses 64bits to store a single number value.  With this number of bits 2<sup>64</sup> numbers or about 18 with 18 zeros could be represented.  Some of those bits are used to store a negative sign or the position of the decimal point so it more like a 9 with 15 zeros.
 
 There are special numbers like _Infinity_
