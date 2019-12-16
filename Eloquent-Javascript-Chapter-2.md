@@ -19,4 +19,21 @@ Executing a function is called _invoking_, _calling_ or _applying_ it.  Values g
 
 Some functions product **side effects** like writing text to screen, others produce a value this is said to _return_ a value. Anything that produces a value is an expression.
 
-Conditional Execution is created with the if keyword.
+_Conditional Execution_ is created with the if keyword.
+
+_Looping control flow_ allows us to repeat code with a new program state.
+
+The **while** loop keeps entering the statement as long as an expression produces true.
+
+The **do** loop is like a while loop except it always executes its statement at least once.
+
+The **for** loop is a shorter and a more comprehensive form of other loops.
+
+The _break_ statement immediately jumps out of a loop.
+
+The _continue_ keyword immediately ends the current loop body and begins the next iteration.
+
+The **switch** construct is similar to a chain of _if/else if_ statements but is consider awkward, break statements must be placed after all case statements.
+
+
+
