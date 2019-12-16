@@ -8,7 +8,7 @@
    * [2nd edition Code SandBox](https://eloquentjavascript.net/2nd_edition/code/)
 
 1. [Values, Types, and Operators](https://github.com/astrokd/learning-journal/wiki/Eloquent-Javascript-Chapter-1)
-2. [Program Structure](https://eloquentjavascript.net/02_program_structure.html)
+2. [Program Structure](https://github.com/astrokd/learning-journal/wiki/Eloquent-Javascript-Chapter-2)
 3. [Functions]
 4. [Data Structures: Objects and Arrays]
 5. [Higher-order Functions]
