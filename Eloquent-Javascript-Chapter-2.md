@@ -35,5 +35,6 @@ The _continue_ keyword immediately ends the current loop body and begins the nex
 
 The **switch** construct is similar to a chain of _if/else if_ statements but is consider awkward, break statements must be placed after all case statements.
 
-
+Summary
+> You now know that a program is built out of statements, which themselves sometimes contain more statements. Statements tend to contain expressions, which themselves can be built out of smaller expressions.
 
