@@ -2,6 +2,14 @@
 
 [Chapter 3 webpage](https://eloquentjavascript.net/03_functions.html)
 
+A function definition is a binding where the value of the binding is a function.
+
+``` javascript
+const square = function(x) {
+  return x * x;
+};
+```
+
 **Bindings** have **scope**, which is the part of the program that the binding is visible.  A code block can see all the bindings that are local scopes that contain it.
 
 Function bindings simply act as a name for a block of code but can also act like a value and be redefined after being declared.
@@ -15,11 +23,17 @@ if (safeMode) {
 }
 ```
 
-The **function** keyword when used at the start of a statement is a slightly shorter way to create a function.
+The **function** keyword when used at the start of a statement is a slightly shorter way to create a function.  This is called a function _declaration_.
 
 ``` javascript
 function square(x) {
   return x * x;
 }
 ```
+Function declarations are not part of the typical top-to-bottom flow control.  They are moved to the top of their scope.
+
+The **arrow function** ( => ) is a third notation for functions, the purpose for arrow function is mostly to enable writing small function expressions in a less verbose way.
+
+The **call stack** is where the computer stores the current context of a flow control.  When a function is called it is placed on top of the stack.  When a function returns it is removed from the stack.
+
 
