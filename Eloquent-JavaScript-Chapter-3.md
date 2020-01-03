@@ -50,5 +50,5 @@ console.log(twice(4));
 // → 10
 ```
 
-
+A function that calls itself is called **recursive**.  Recursion is generally slower than a loop but some programs deal with complex concepts that is makes sense to give up efficiency from a more user friendly style.  But recursion isn't always an inefficient alternative to looping, sometimes it is the only way to explore several branches of a process.
 
