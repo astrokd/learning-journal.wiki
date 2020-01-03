@@ -36,4 +36,19 @@ The **arrow function** ( => ) is a third notation for functions, the purpose for
 
 The **call stack** is where the computer stores the current context of a flow control.  When a function is called it is placed on top of the stack.  When a function returns it is removed from the stack.
 
+Function arguments in Javascript are extremely flexible.  If you provide too many parameters in a function call the extras are ignored.  If you write the = operator after a parameter followed by an expression the value will replace the argument if no parameter is provided.
+
+A function that references bindings from local scopes around it is called a **closure**.  A good way to think of functions as containing both the code in the body and the environment in which they are created.
+
+```javascript
+function multiplier(factor) {
+  return number => number * factor;
+}
+
+let twice = multiplier(3);
+console.log(twice(4));
+// → 10
+```
+
+
 
