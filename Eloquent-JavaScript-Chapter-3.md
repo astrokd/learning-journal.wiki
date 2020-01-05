@@ -52,6 +52,18 @@ console.log(twice(4));
 
 A function that calls itself is called **recursive**.  Recursion is generally slower than a loop but some programs deal with complex concepts that is makes sense to give up efficiency from a more user friendly style.  But recursion isn't always an inefficient alternative to looping, sometimes it is the only way to explore several branches of a process.
 
-In general there are two reasons to write functions.  One, you find yourself writing similar code multiple times, instead of doing that you 
+```javascript
+function power(base, exponent) {
+  if (exponent == 0) {
+    return 1;
+  } else {
+    return base * power(base, exponent - 1);
+  }
+}
+
+console.log(power(2, 4));
+```
+
+In general there are two reasons to create functions.  One, you find yourself writing similar code multiple times, instead of doing that you take the repeated code put it in a function and give a good name.  Two, you need some functionality and are sure it will need it's own function but you haven't written the code yet.
 
 
