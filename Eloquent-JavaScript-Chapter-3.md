@@ -66,4 +66,6 @@ console.log(power(2, 4));
 
 In general there are two reasons to create functions.  One, you find yourself writing similar code multiple times, instead of doing that you take the repeated code put it in a function and give a good name.  Two, you need some functionality and are sure it will need it's own function but you haven't written the code yet.
 
+Functions can be named for their return value or their side effect.  A **pure** function is a value producing function that does have or use side effects.  It doesn't use global variables and when called with the same arguments it always returns the same value.
+
 
