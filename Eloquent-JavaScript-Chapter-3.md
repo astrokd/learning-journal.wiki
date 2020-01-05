@@ -68,4 +68,21 @@ In general there are two reasons to create functions.  One, you find yourself wr
 
 Functions can be named for their return value or their side effect.  A **pure** function is a value producing function that does have or use side effects.  It doesn't use global variables and when called with the same arguments it always returns the same value.
 
+### Summary
+
+``` Javascript
+// Define f to hold a function value
+const f = function(a) {
+  console.log(a + 2);
+};
+
+// Declare g to be a function
+function g(a, b) {
+  return a * b * 3.5;
+}
+
+// A less verbose function value
+let h = a => a % 3;
+```
+
 
