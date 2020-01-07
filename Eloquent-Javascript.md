@@ -1,4 +1,4 @@
-# Eloquent Javascript learning journal
+# Eloquent Javascript (3rd edition) learning journal
 
 [Eloquent Javascript website](https://eloquentjavascript.net/)
 
