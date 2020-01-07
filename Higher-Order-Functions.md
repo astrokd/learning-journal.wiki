@@ -1,0 +1,2 @@
+- [EJ 3rd ed, Chapter 5 Higher-Order Functions](https://eloquentjavascript.net/05_higher_order.html)
+- [EJ 1st ed, Chapter 6 Functional Programming](https://eloquentjavascript.net/1st_edition/chapter6.html)
