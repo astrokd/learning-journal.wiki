@@ -11,7 +11,7 @@
 2. [Program Structure](https://github.com/astrokd/learning-journal/wiki/Eloquent-Javascript-Chapter-2)
 3. [Functions](https://github.com/astrokd/learning-journal/wiki/Eloquent-JavaScript-Chapter-3)
 4. Data Structures: Objects and Arrays
-5. [Higher-order Functions](https://eloquentjavascript.net/05_higher_order.html)
+5. [Higher-order Functions](https://github.com/astrokd/learning-journal/wiki/Higher-Order-Functions)
 6. The Secret Life of Objects
 7. Project: A Robot
 8. Bugs and Errors
