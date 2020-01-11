@@ -8,3 +8,10 @@ Changes to the are handled by steering committee called TC39.  Proposals are man
 
 ### The Web Rules Everything About (JS)
 
+Changes to JS are dictated by the web.
+
+Some code in JS JS is not spec'd in JS, like;
+```javascript
+alert("Hello, JS!");
+```
+
