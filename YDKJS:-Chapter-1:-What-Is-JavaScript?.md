@@ -35,3 +35,6 @@ HTML and CSS are forward compatible since code with new features in an old brows
 ### Jumping
 For code that is new and incompatible syntax the solution is using a tool to convert it from one form to another, aka a transpiling.  It is recommended to use the latest version of JS and transpile your code to work in older environments.
 ### Filing
+If a forwards-compatibility issue is related to a missing API the common solution is to provide a definition for the missing API that stands in for older environments, this oattern is called a polyfill (aka shim).
+
+> Transpilation and polyfilling are two highly effective techniques for addressing that gap between code that uses the latest stable features in the language and the old environments a site or application needs to still support.
