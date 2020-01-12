@@ -38,3 +38,10 @@ For code that is new and incompatible syntax the solution is using a tool to con
 If a forwards-compatibility issue is related to a missing API the common solution is to provide a definition for the missing API that stands in for older environments, this oattern is called a polyfill (aka shim).
 
 > Transpilation and polyfilling are two highly effective techniques for addressing that gap between code that uses the latest stable features in the language and the old environments a site or application needs to still support.
+
+### What's In an Interpretation?
+Programming languages are thought of as either **interpreted** or **scripted**.  Interpreted is considered superior because they are **compiled**.  Compiled languages are converted to a binary from source code, and before being compiled they are **parsed** for errors.
+JS is a parsed language, errors are checked for before execution.  And JS is converted to a optimized form before execution.
+
+### Web Assembly (WASM)
+Performance has driven JS evolution.  WASM creates a way for non-JS programs to be converted to a form that a JS engine can run.  WASM converted code is a form that is like Assembly and is skipping the typical JS parsing/compilation.  Therefor it is fast and allows for features that are not or not yet in JS.
