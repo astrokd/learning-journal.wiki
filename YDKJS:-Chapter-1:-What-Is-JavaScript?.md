@@ -1,4 +1,5 @@
-# What is JavaScript
+[What is JavaScript](https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/get-started/ch1.md)
+
 
 Not Java and not really a scripting language.  Can be abbreviated with just JS and is spec'd by ECMAScript and the latest revision is 2019 so it can also me abbreviated with ES2019.
 
