@@ -30,4 +30,8 @@ JS is backwards compatible but not forwards.
 
 HTML and CSS are forward compatible since code with new features in an old browser is just skipped over.  but HTML and CSS are not backward compatible, old code will probably not work in a new browser.  Skipping statements is not something a programming language can do.
 
+## Gaps
 
+### Jumping
+For code that is new and incompatible syntax the solution is using a tool to convert it from one form to another, aka a transpiling.  It is recommended to use the latest version of JS and transpile your code to work in older environments.
+### Filing
