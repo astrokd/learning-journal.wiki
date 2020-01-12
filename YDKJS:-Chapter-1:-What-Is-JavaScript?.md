@@ -14,4 +14,20 @@ Some code in JS JS is not spec'd in JS, like;
 ```javascript
 alert("Hello, JS!");
 ```
+It and other functions exist by consensus in all Web JS environments.
+
+Developer tools don't always show native JS behavior, code will not always be handled as it would be in the JS engine.
+
+### Many Faces
+
+JS has multiple code patterns or paradigms.  The typical paradigms of Procedural, Object Oriented, and Functional all exist in JS.
+
+### Backwards & Forwards
+
+JS is backwards compatible but not forwards.  
+
+> Backwards compatibility means that once something is accepted as valid JS, there will not be a future change to the language that causes that code to become invalid JS. 
+
+HTML and CSS are forward compatible since code with new features in an old browser is just skipped over.  but HTML and CSS are not backward compatible, old code will probably not work in a new browser.  Skipping statements is not something a programming language can do.
+
 
