@@ -45,3 +45,12 @@ JS is a parsed language, errors are checked for before execution.  And JS is con
 
 ### Web Assembly (WASM)
 Performance has driven JS evolution.  WASM creates a way for non-JS programs to be converted to a form that a JS engine can run.  WASM converted code is a form that is like Assembly and is skipping the typical JS parsing/compilation.  Therefor it is fast and allows for features that are not or not yet in JS.
+
+### Strictly Speaking
+```javascript
+"use strict";
+```
+Strict mode is like a linter in that it throughs early errors and is meant to remind you how JS should be written for high quality and best performance.  nothing is allowed before the strict mode declaration except whitespace and comments or it will be rendered useless.  
+> ... more/most new JS code being written using the ES6 module format. ES6 modules assume strict mode, so all code in such files is automatically defaulted to strict mode.
+
+### Defuned
