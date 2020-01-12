@@ -53,4 +53,4 @@ Performance has driven JS evolution.  WASM creates a way for non-JS programs to 
 Strict mode is like a linter in that it throughs early errors and is meant to remind you how JS should be written for high quality and best performance.  nothing is allowed before the strict mode declaration except whitespace and comments or it will be rendered useless.  
 > ... more/most new JS code being written using the ES6 module format. ES6 modules assume strict mode, so all code in such files is automatically defaulted to strict mode.
 
-### Defuned
+### Defined
