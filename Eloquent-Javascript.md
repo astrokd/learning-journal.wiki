@@ -10,7 +10,7 @@
 1. [Values, Types, and Operators](https://github.com/astrokd/learning-journal/wiki/Eloquent-Javascript-Chapter-1)
 2. [Program Structure](https://github.com/astrokd/learning-journal/wiki/Eloquent-Javascript-Chapter-2)
 3. [Functions](https://github.com/astrokd/learning-journal/wiki/Eloquent-JavaScript-Chapter-3)
-4. Data Structures: Objects and Arrays
+4. [Data Structures: Objects and Arrays](https://github.com/astrokd/learning-journal/wiki/Eloquent-Javascript-Chapter-4)
 5. [Higher-order Functions](https://github.com/astrokd/learning-journal/wiki/Eloquent-JavaScript-Chapter-5)
 6. The Secret Life of Objects
 7. Project: A Robot
