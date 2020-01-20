@@ -12,3 +12,13 @@ For example array.length vs array["length"].
 **Methods**
 > Properties that contain functions are generally called methods of the value they belong to, as in “toUpperCase is a method of a string”.
 
+**Objects**
+> Values of the type object are arbitrary collections of properties.
+
+Using **braces** is one to create objects.
+```javascript
+let day1 = {
+  squirrel: false,
+  events: ["work", "touched tree"]
+};
+```
