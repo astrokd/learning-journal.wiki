@@ -43,7 +43,7 @@ If a forwards-compatibility issue is related to a missing API the common solutio
 ### What's In an Interpretation?
 Programming languages are thought of as either **interpreted** or **scripted**.  Interpreted is considered superior because they are **compiled**.  Compiled languages are converted to a binary from source code, and before being compiled they are **parsed** for errors.
 JS is a parsed language, errors are checked for before execution.  And JS is converted to a optimized form before execution.
-> I think it's clear that in spirit, if not in practice, JS is a compiled language.
+> I think it's clear that in spirit, if not in practice, **JS is a compiled language**.
 
 ### Web Assembly (WASM)
 Performance has driven JS evolution.  WASM creates a way for non-JS programs to be converted to a form that a JS engine can run.  WASM converted code is a form that is like Assembly and is skipping the typical JS parsing/compilation.  Therefor it is fast and allows for features that are not or not yet in JS.
