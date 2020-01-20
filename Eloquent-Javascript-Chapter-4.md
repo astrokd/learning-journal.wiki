@@ -22,3 +22,4 @@ let day1 = {
   events: ["work", "touched tree"]
 };
 ```
+Properties in an object can be assigned with the = operator, if the property doesn't exist it is created.
