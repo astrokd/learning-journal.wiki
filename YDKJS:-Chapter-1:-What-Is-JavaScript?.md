@@ -56,3 +56,8 @@ Strict mode is like a linter in that it throughs early errors and is meant to re
 > ... more/most new JS code being written using the ES6 module format. ES6 modules assume strict mode, so all code in such files is automatically defaulted to strict mode.
 
 ### Defined
+> JS is an implementation of the ECMAScript standard (version ES2019 as of this writing), which is guided by the TC39 committee and hosted by ECMA. It runs in browsers and other JS environments such as Node.js.
+
+JS is a multi-paradigm language, meaning the syntax and capabilities allow a developer to mix and match (and bend and reshape!) concepts from various major paradigms, such as procedural, object-oriented (OO/classes), and functional (FP).
+
+JS is a compiled language, meaning the tools (including the JS engine) process and verify a program (reporting any errors!) before it executes.
