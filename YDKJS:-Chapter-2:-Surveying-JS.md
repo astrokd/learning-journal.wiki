@@ -6,7 +6,7 @@
 ### Values
 > Values come in two forms in JS: **primitive** and **object**.
 
-**Strings** can be defined with double quotes `"`, single quotes `'`, or or backticks `` ` ``(for use with expressions).
+**Strings** can be defined with double quotes `"`, single quotes `'`, or or back-ticks `` ` ``(for use with expressions).
 
 **Boolean** are define with either a `true` or `false`.
 
@@ -16,3 +16,4 @@ There are also two other primitives which describe the absence of value `null` `
 
 Another primitive is a special-purpose value called symbol, typically used in low-level code such as in libraries and frameworks.
 
+### Arrays And Objects
