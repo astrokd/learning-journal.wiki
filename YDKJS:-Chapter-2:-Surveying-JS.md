@@ -6,4 +6,4 @@
 ### Values
 > Values come in two forms in JS: **primitive** and **object**.
 
-Strings can be defined with double quotes `"`, single quotes `'`, or or ticks `\``(for use with expressions)
+Strings can be defined with double quotes `"`, single quotes `'`, or or ticks `\\\\``(for use with expressions)
