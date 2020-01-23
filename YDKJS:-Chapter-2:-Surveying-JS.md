@@ -21,4 +21,5 @@ Another primitive is a special-purpose value called symbol, typically used in lo
 
 > JS arrays can hold any value type, either primitive or object (including other arrays).
 
-JS Objects are > an unordered, keyed collection of any various values.
+JS Objects are; 
+> an unordered, keyed collection of any various values.
