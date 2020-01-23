@@ -17,3 +17,4 @@ There are also two other primitives which describe the absence of value `null` `
 Another primitive is a special-purpose value called symbol, typically used in low-level code such as in libraries and frameworks.
 
 ### Arrays And Objects
+**Objects** are the other value type in JS. **Arrays** are a special type of object of ordered and numerically indexed list.
