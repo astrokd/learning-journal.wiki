@@ -18,3 +18,7 @@ Another primitive is a special-purpose value called symbol, typically used in lo
 
 ### Arrays And Objects
 **Objects** are the other value type in JS. **Arrays** are a special type of object of ordered and numerically indexed list.
+
+> JS arrays can hold any value type, either primitive or object (including other arrays).
+
+JS Objects are > an unordered, keyed collection of any various values.
