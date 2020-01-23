@@ -24,3 +24,15 @@ JS arrays;
 
 JS Objects are; 
 > an unordered, keyed collection of any various values.
+
+### Value Type Determination
+The `typeof` operator tells you the built-in type, primitive or object. Note null and arrays return object here.
+
+### Declaring and Using Variables
+Variables are containers for values.
+
+`var` is one identifier to declare a variable.
+`let` declares a variable with block scoping.
+`const` like let with limited scope but cannot be re-assigned.
+
+There other ways to declare variables in JS.  Functions name and arguments are declared variables, and the catch clause declares a variable.
