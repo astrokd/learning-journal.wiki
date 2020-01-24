@@ -35,4 +35,6 @@ Variables are containers for values.
 `let` declares a variable with block scoping.
 `const` like let with limited scope but cannot be re-assigned.
 
-There are other ways to declare variables in JS.  Functions name and arguments are declared variables, and the catch clause declares a variable.
+There are other ways to declare variables in JS.  Functions name and arguments are declared variables, the argument variables scope is only inside the function while the functions scope is outside the function.  And the catch clause declares a variable.
+
+### Functions
