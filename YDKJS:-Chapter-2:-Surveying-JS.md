@@ -53,3 +53,4 @@ var awesomeFunction = function(coolThings) {
     return amazingStuff;
 };
 ```
+Treating functions as values allow JS to support the functional programming pattern.  Functions in JS can receive any number of parameters from none upward.  Functions can also return a value with the return keyword.  Functions can be assigned as properties of an object.
