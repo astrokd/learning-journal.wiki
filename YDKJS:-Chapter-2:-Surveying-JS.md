@@ -38,3 +38,11 @@ Variables are containers for values.
 There are other ways to declare variables in JS.  Functions name and arguments are declared variables, the argument variables scope is only inside the function while the functions scope is outside the function.  And the catch clause declares a variable.
 
 ### Functions
+
+Functions can be declared with a **function** definition like this;
+```javascript
+function awesomeFunction(coolThings) {
+    // ..
+    return amazingStuff;
+}
+```
