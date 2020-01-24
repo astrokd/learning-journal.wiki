@@ -39,10 +39,17 @@ There are other ways to declare variables in JS.  Functions name and arguments a
 
 ### Functions
 
-Functions can be declared with a **function** definition like this;
+Functions can be **declared** with a **function** definition like this;
 ```javascript
 function awesomeFunction(coolThings) {
     // ..
     return amazingStuff;
 }
+```
+Functions can also be defined with a function expressions like this;
+```javascript
+var awesomeFunction = function(coolThings) {
+    // ..
+    return amazingStuff;
+};
 ```
