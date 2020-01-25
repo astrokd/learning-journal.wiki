@@ -31,9 +31,9 @@ The `typeof` operator tells you the built-in type, primitive or object. Note nul
 ### Declaring and Using Variables
 Variables are containers for values.
 
-`var` is one identifier to declare a variable.
-`let` declares a variable with block scoping.
-`const` like let with limited scope but cannot be re-assigned.
+- `var` is one identifier to declare a variable.
+- `let` declares a variable with block scoping.
+- `const` like let with limited scope but cannot be re-assigned.
 
 There are other ways to declare variables in JS.  Functions name and arguments are declared variables, the argument variables scope is only inside the function while the functions scope is outside the function.  And the catch clause declares a variable.
 
