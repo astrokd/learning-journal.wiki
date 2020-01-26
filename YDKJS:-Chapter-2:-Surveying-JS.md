@@ -53,4 +53,9 @@ var awesomeFunction = function(coolThings) {
     return amazingStuff;
 };
 ```
-Treating functions as values allow JS to support the functional programming pattern.  Functions in JS can receive any number of parameters from none upward.  Functions can also return a value with the return keyword.  Functions can be assigned as properties of an object.
+Treating functions as values allow JS to support the functional programming pattern.  
+
+Functions in JS can receive any number of parameters from none upward.  Functions can also return a value with the **return** keyword.  Functions can be assigned as properties of an object.
+
+### Comparisons
+The strict equality operator `===` (aka triple-equals) compares the value and the type.  So type conversion is not allowed during comparisons using this operator.  But strict equals doesn't report true when comparing `NaN` to `NaN`.  For scenarios like this `Number.isNaN(...)` or `Object.is(...)` can be used to make better comparisons.
