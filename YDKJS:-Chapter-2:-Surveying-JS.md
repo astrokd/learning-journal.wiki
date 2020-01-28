@@ -58,4 +58,22 @@ Treating functions as values allow JS to support the functional programming patt
 Functions in JS can receive any number of parameters from none upward.  Functions can also return a value with the **return** keyword.  Functions can be assigned as properties of an object.
 
 ### Comparisons
-The strict equality operator `===` (aka triple-equals) compares the value and the type.  So type conversion is not allowed during comparisons using this operator.  But strict equals doesn't report true when comparing `NaN` to `NaN`.  For scenarios like this `Number.isNaN(...)` or `Object.is(...)` can be used to make better comparisons.  When comparing objects strictly equal will always return false.  
+The strict equality operator `===` (aka triple-equals) compares the value and the type.  So type conversion is not allowed during comparisons using this operator.  But strict equals doesn't report true when comparing `NaN` to `NaN`.  For scenarios like this `Number.isNaN(...)` or `Object.is(...)` can be used to make better comparisons.  When comparing objects strictly equal will always return false this is because. For example;
+
+```javascript
+var x = [ 1, 2, 3 ];
+
+// assignment is by reference-copy, so
+// y references the *same* array as x,
+// not another copy of it.
+var y = x;
+
+y === x;              // true
+y === [ 1, 2, 3 ];    // false
+x === [ 1, 2, 3 ];    // false 
+[ 1, 2, 3 ] === [ 1, 2, 3 ];    // false
+```
+> The array structure and contents don't matter in this comparison, only the reference identity.
+
+Comparison of two identical arrays or objects would be called "structural equality" and JS doesn't provide this because of the complexity and corner cases.
+
