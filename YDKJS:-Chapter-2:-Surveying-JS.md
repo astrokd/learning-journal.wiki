@@ -73,7 +73,19 @@ y === [ 1, 2, 3 ];    // false
 x === [ 1, 2, 3 ];    // false 
 [ 1, 2, 3 ] === [ 1, 2, 3 ];    // false
 ```
-> The array structure and contents don't matter in this comparison, only the reference identity.
+> The array structure and contents don't matter in this comparison, only the **reference identity**.
 
 Comparison of two identical arrays or objects would be called "structural equality" and JS doesn't provide this because of the complexity and corner cases.
+
+#### Coercive Comparisons
+The "loose equality" operator `==` (aka double-equals) compares the value and allows coercion of type to help this happen, this could also be called "coercive equality".
+
+```javascript
+42 == "42";             // true
+1 == true;              // true
+```
+The `==` operator prefers primitive and numeric comparisons and will convert to them when ever possible.  The comparison operators `<`, `>`, `<=`, and `>=` will also allow coercion first if the types differ.  All these operators perform strict comparison if the types being compared already match.
+
+### How We Organize in JS
+
 
