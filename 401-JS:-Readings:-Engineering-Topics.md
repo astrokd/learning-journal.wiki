@@ -4,11 +4,26 @@
 * [Solving Problems](https://simpleprogrammer.com/solving-problems-breaking-it-down/)
   - Simple problem solving steps
     1. Read the problem completely twice or more.
+        - spend a lot of time here, the better you understand a problem the more likely you are to get to the best solution.
     2. Solve the problem manually with 3 sets of sample data. 
         - (x=1,..., x=3 (aka, the simplest version, all the way to a fairly complex with 3 times the complexity of x=1)).
+        - also look for corner and edge cases.
     3. Optimize the manual steps.
+        - it's can be easier to optimize manual solution than to optimize a coded one.
+        - look to remove duplicate steps.
     4. Write the manual steps as comments or pseudo-code.
+        - Write an outline of of the structure of the code.
     5. Replace the comments or pseudo-code with real code.
+        - If you struggle here it is usually because of two possible reasons;
+          * you didn't break the problem down enough
+          * you don't know your programming language enough
+            - these things you should know how to do in your programing language.
+              * Create a list
+              * Sort a list or array
+              * Create a map or dictionary
+              * Loop through a list, or dictionary
+              * Parse strings
+              * Convert from string to int, int to string, etc.
     6. Optimize the real code.
 * [Act like you make 000/hr](https://medium.com/swlh/pretend-your-time-is-worth-1-000-hour-and-youll-become-100x-more-productive-f04628bb3e6d)
 * [How to think like a programmer](https://www.freecodecamp.org/news/how-to-think-like-a-programmer-lessons-in-problem-solving-d1d8bf1de7d2/)
