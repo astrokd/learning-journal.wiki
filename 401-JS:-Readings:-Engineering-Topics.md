@@ -35,6 +35,9 @@
   - How to be a good problem solver.
   - Have a method to avoid wasting time.
   - Have a framework for problem solving.
-    - Understand
+    - Understand; be able to explain it in simple terms.
+    - Plan; write down the steps of your plan.
+    - Divide; break the problem down into sub-problems.
+    - Stuck?; 
 * [The 5 Whys and Hows](http://asq.org/healthcare-use/why-quality/five-whys.html)
 
