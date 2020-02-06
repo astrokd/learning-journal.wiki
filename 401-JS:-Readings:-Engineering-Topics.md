@@ -5,7 +5,7 @@
   - Simple problem solving steps
     1. Read the problem completely twice or more.
     2. Solve the problem manually with 3 sets of sample data. 
-      - (x=1,..., x=3 (aka, the simplest version, all the way to a fairly complex with 3 times the complexity of x=1)).
+        - (x=1,..., x=3 (aka, the simplest version, all the way to a fairly complex with 3 times the complexity of x=1)).
     3. Optimize the manual steps.
     4. Write the manual steps as comments or pseudo-code.
     5. Replace the comments or pseudo-code with real code.
