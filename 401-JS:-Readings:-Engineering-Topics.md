@@ -32,5 +32,9 @@
   - If you don't manage your time it will manage you.
   - Don't be afraid to say no, a lot.
 * [How to think like a programmer](https://www.freecodecamp.org/news/how-to-think-like-a-programmer-lessons-in-problem-solving-d1d8bf1de7d2/)
+  - How to be a good problem solver.
+  - Have a method to avoid wasting time.
+  - Have a framework for problem solving.
+    - Understand
 * [The 5 Whys and Hows](http://asq.org/healthcare-use/why-quality/five-whys.html)
 
