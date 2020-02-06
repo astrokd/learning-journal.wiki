@@ -26,7 +26,7 @@
               * Convert from string to int, int to string, etc.
     6. Optimize the real code.
         - Not always necessary but you can make sure variable names are meaningful here cut out any lines if possible.
-* [Act like you make 000/hr](https://medium.com/swlh/pretend-your-time-is-worth-1-000-hour-and-youll-become-100x-more-productive-f04628bb3e6d)
+* [Act like you make 1000/hr](https://medium.com/swlh/pretend-your-time-is-worth-1-000-hour-and-youll-become-100x-more-productive-f04628bb3e6d)
   - What would happen if you placed a high value on your time.
   - Rather than being busy be focused.  Don't let unimportant tasks take you off your focus.
   - If you don't manage your time it will manage you.
