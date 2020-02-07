@@ -38,6 +38,7 @@
     - Understand; be able to explain it in simple terms.
     - Plan; write down the steps of your plan.
     - Divide; break the problem down into sub-problems.
-    - Stuck?; 
+    - Stuck?; Debug, Reassess, Research.  Also, start anew with fresh eyes.
+  - Practice, micro problem-solving, coding challenges, something you enjoy.
 * [The 5 Whys and Hows](http://asq.org/healthcare-use/why-quality/five-whys.html)
 
