@@ -43,5 +43,5 @@
 * [The 5 Whys and Hows](http://asq.org/healthcare-use/why-quality/five-whys.html)
   - Used to drill down into the details of a problem or solution.
   - When you want to delve into more details of a problem.
-  - Clear state the problem or solution and write about 5 Why's or How's.
+  - Clearly state the problem or solution and write about 5 Why's or How's.
 
