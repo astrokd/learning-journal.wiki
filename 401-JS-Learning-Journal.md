@@ -1,5 +1,5 @@
 - [Class 01](https://github.com/astrokd/learning-journal/wiki/Class-01-Learning-Journal)
-- [Read 01]()
+- [Read 01](https://github.com/astrokd/learning-journal/wiki/Class-01-Read)
 - [Class 02](https://github.com/astrokd/learning-journal/wiki/Class-02-Learning-Journal)
 - [Read 02]()
 - [Class 03]()
