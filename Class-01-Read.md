@@ -19,3 +19,11 @@
 - Patch = backword compatible bug fixes
 
 ### Test Driven Development
+TDD is a method for writing code, relying on small testable feature. This can speed up dev time and help Dev's understand the goals.
+Steps
+- **RED** Plan code to be written, Write tests for code, run these tests, at this point they will fail (red).
+- **GREEN** Write code to pass tests, run tests again, if pass (green).
+- **Refactor** iprove code for speed and memory, and **readability**
+
+### Continuous Integration
+Merge code frequently
