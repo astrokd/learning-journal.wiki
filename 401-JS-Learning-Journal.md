@@ -1,4 +1,4 @@
-- [Class 01]()
+- [Class 01](https://github.com/astrokd/learning-journal/wiki/Class-01-Learning-Journal)
 - [Class 02]()
 - [Class 03]()
 - [Class 04]()
