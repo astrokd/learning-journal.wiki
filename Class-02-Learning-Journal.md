@@ -1,6 +1,6 @@
 Today I Learned
 - Linux is a rewritten version of Unix designed to be free.
-- Unix commands structure is '<command> <argument>'
+- Unix commands structure is `<command> <argument>`
 - Arguments are generally written like so [flags], [parameters], [flag=parameter],...
 - Lab 01 code and testing makes a lot more sense after code review.
 - In testing the if statement describes the statement.
