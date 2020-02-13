@@ -16,4 +16,13 @@ Are **Relational** databases, storing data in tables linked by keys.  Great for 
 #### NoSQL
 Are base on **Document Storage** and information is stored in **one record**.  Data is like an object.  Data stored this way is flexible and unstructured and can be accessed fast.
 
+## Mongo DB Client, command line interface
+- Accessing CLI: `mongo`
+- Getting: `help`
+- Show current DBs: `show dbs`
+- access a DB: `use <db_name>
+- find objects in db: `db.<db_name>.find()
+
+
+
 
