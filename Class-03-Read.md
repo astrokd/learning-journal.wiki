@@ -9,10 +9,10 @@
 6. Objects should be used to bundle multiple pieces of different data.
 
 ## CRUD operations
-- CREATE: Add to data store
-- READ: Retrieve from data store
-- UPDATE: Edit data in data store
-- Delete: Remove data in data store
+- **CREATE**: Add to data store
+- **READ**: Retrieve from data store
+- **UPDATE**: Edit data in data store
+- **Delete**: Remove data in data store
 
 ## Databases
 
