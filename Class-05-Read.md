@@ -3,7 +3,7 @@
 - [Read: What’s a Linked List, Anyway pt1](https://medium.com/basecs/whats-a-linked-list-anyway-part-1-d8b7e6508b9d)
 - [Read: What’s a Linked List, Anyway pt2](https://medium.com/basecs/whats-a-linked-list-anyway-part-2-131d96f71996)
 
-Link list in JS
+**From class** - Link list in JS
 ```javascript
 class Node {
   constructor(valve, next) {
