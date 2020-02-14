@@ -16,6 +16,8 @@ In memory testing allows you spin up a mongodb DB in memory to run a test.
 
 [The Repository Design Pattern](https://cubettech.com/resources/blog/introduction-to-repository-design-pattern/)
 
+> In Software Engineering a design pattern is a reusable solution to a general problem occurring in a given context in software design.
+
 **Skim**
 
 [mongo memory server](https://www.npmjs.com/package/mongodb-memory-server)
