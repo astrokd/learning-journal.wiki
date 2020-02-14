@@ -16,7 +16,11 @@ In memory testing allows you spin up a mongodb DB in memory to run a test.
 
 [The Repository Design Pattern](https://cubettech.com/resources/blog/introduction-to-repository-design-pattern/)
 
-> In Software Engineering a design pattern is a reusable solution to a general problem occurring in a given context in software design.
+> In Software Engineering a design pattern is a reusable solution to a general problem occurring in a given context in software design...
+
+> A Repository pattern is a kind of container where data access logic is stored.
+
+The pattern allows business logic to access the data whit have or needing knowledge of the data source.
 
 **Skim**
 
