@@ -1,8 +1,6 @@
 <p>From Candidate to Employee; Robert Half Technology</p>
 <p><a href="https://www.linkedin.com/in/artemz/">linkedin: Artem Zakharchenko</a></p>
 <p>Talk is about Using a Recruiter</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
 <ul>
 <li>working with a recruiter
 <ul>
