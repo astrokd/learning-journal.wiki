@@ -1,12 +1,13 @@
 **Read**
 
 [In Memory Database Testing (Blog Article)](https://dev.to/paulasantamaria/testing-node-js-mongoose-with-an-in-memory-database-32np)
+
 In memory testing allows you spin up a mongodb DB in memory to run a test.
 
 - Pros
-  - Like a regular database, no mocks
+  - Like a regular database no need to have a mock DB running
   - faster development, no mocks
-  - more reliable tests, no mocks
+  - more reliable tests, no mocks that might be not up to date
   - Easier to build tests
 - Cons
   - in memory db needs to be seeded
