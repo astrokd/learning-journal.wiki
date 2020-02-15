@@ -8,7 +8,7 @@
 - [Read 07](https://github.com/astrokd/learning-journal/wiki/Class-07-Read)
 - [Read 08](https://github.com/astrokd/learning-journal/wiki/Class-08-Read)
 - [Read 09](https://github.com/astrokd/learning-journal/wiki/Class-09-Read)
-- [Read 10](https://github.com/astrokd/learning-journal/wiki/Class-10-Read)
+- [Read 10]()
 - [Read 11](https://github.com/astrokd/learning-journal/wiki/Class-11-Read)
 - [Read 12](https://github.com/astrokd/learning-journal/wiki/Class-12-Read)
 - [Read 13](https://github.com/astrokd/learning-journal/wiki/Class-13-Read)
