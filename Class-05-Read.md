@@ -8,7 +8,24 @@ Two types of Linked Lists are **Singly** and **Doubly**, Singly only points to t
 
 ![SinglyLinkedList](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-05/resources/images/LinkedList1.PNG)
 
-When Traversing a link list we use a while loop and rely on next to lead to the next Node or end the loop.
+When Traversing a link list we use a **while loop** and rely on next to lead to the next Node or end the loop.
+
+Pseudo code for a method that checks if a value is included in a linked list.
+```
+ALGORTIHM Includes (value)
+		// INPUT <-- integer value
+		// OUTPUT <-- boolean
+			
+			Current <-- Head
+
+			WHILE Current is not NULL
+				IF Current.Value is equal to value
+					return TRUE
+
+				Current <-- Current.Next
+
+			return FALSE
+```
 
 - [Read: What’s a Linked List, Anyway pt1](https://medium.com/basecs/whats-a-linked-list-anyway-part-1-d8b7e6508b9d)
 
