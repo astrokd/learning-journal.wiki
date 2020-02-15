@@ -1,3 +1,5 @@
+[https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-04/DISCUSSION.md](https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-04/DISCUSSION.md)
+
 **Read**
 
 [In Memory Database Testing (Blog Article)](https://dev.to/paulasantamaria/testing-node-js-mongoose-with-an-in-memory-database-32np)
