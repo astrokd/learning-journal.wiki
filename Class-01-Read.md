@@ -29,3 +29,7 @@ Steps
 
 ### Continuous Integration
 Merge code frequently
+
+[TDD in JS](http://www.letscodejavascript.com/)
+### How to build maintainable web apps
+
