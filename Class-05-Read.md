@@ -26,6 +26,9 @@ ALGORTIHM Includes (value)
 
 			return FALSE
 ```
+Big O of Time for above is O(n) because it might travers the whole list.
+Big O of Space for above is O(1) because there is no additional space used.
+
 
 - [Read: What’s a Linked List, Anyway pt1](https://medium.com/basecs/whats-a-linked-list-anyway-part-1-d8b7e6508b9d)
 
