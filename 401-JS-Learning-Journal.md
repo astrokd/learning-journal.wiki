@@ -14,3 +14,7 @@
 - [Read 13](https://github.com/astrokd/learning-journal/wiki/Class-13-Read)
 - [Read 14](https://github.com/astrokd/learning-journal/wiki/Class-14-Read)
 - [No Read 15]()
+- [Read 16](https://github.com/astrokd/learning-journal/wiki/Class-16-Read)
+- [Read 17](https://github.com/astrokd/learning-journal/wiki/Class-17-Read)
+- [Read 18](https://github.com/astrokd/learning-journal/wiki/Class-18-Read)
+- [Read 19](https://github.com/astrokd/learning-journal/wiki/Class-19-Read)
