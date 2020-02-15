@@ -27,3 +27,5 @@ The pattern allows business logic to access the data whit have or needing knowle
 [mongo memory server](https://www.npmjs.com/package/mongodb-memory-server)
 
 [supergoose](https://www.npmjs.com/package/@code-fellows/supergoose)
+
+Supergoose looks like it handles starting and stopping a mongdb for testing
