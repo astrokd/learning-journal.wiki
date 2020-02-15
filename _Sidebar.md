@@ -3,4 +3,4 @@
 * [What the heck is the event loop anyway](https://github.com/astrokd/learning-journal/wiki/What-the-heck-is-the-event-loop-anyway)
 * [401-JS:-Readings:-Engineering-Topics](https://github.com/astrokd/learning-journal/wiki/401-JS:-Readings:-Engineering-Topics)
 * [401 JS Learning Journal](https://github.com/astrokd/learning-journal/wiki/401-JS-Learning-Journal)
-* [Partner Power Hour]()
+* [Partner Power Hour](https://github.com/astrokd/learning-journal/wiki/CodeFellows-Partner-Power-Hour)
