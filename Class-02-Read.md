@@ -1,3 +1,5 @@
+[https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-02/DISCUSSION.md](https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-02/DISCUSSION.md)
+
 ## Functional Programming
 Code is organized into Functions and there is a distinction between impure and pure function.
 
