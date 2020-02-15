@@ -5,7 +5,7 @@
 - [Read 04](https://github.com/astrokd/learning-journal/wiki/Class-04-Read)
 - [Read 05](https://github.com/astrokd/learning-journal/wiki/Class-05-Read)
 - [Read 06](https://github.com/astrokd/learning-journal/wiki/Class-06-Read)
-- [Read 07]()
+- [Read 07](https://github.com/astrokd/learning-journal/wiki/Class-07-Read)
 - [Read 08]()
 - [Read 09]()
 - [Read 10]()
