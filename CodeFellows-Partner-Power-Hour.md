@@ -1,2 +1,2 @@
-- [2-14-2020](https://github.com/astrokd/learning-journal/wiki/CodeFellow-Partner-Power-Hour-2-14-2020)
+- [2-14-2020 - From Candidate to Employee; Robert Half Technology - Artem](https://github.com/astrokd/learning-journal/wiki/CodeFellow-Partner-Power-Hour-2-14-2020)
 - [2-21-2020]()
