@@ -4,9 +4,11 @@
 # Linked Lists
 Linked Lists are a type of Data Structure made up of **Nodes** that have a pointer to the next Node in the list, the last node pointer is null (aka Tail).  The first node in the list is called the **Head**
 
-Two types of Linked Lists are Singly and Doubly, Singly only points to the next node in the list and Doubly points to the next and previous.
+Two types of Linked Lists are **Singly** and **Doubly**, Singly only points to the next node in the list and Doubly points to the next and previous.
 
 ![SinglyLinkedList](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-05/resources/images/LinkedList1.PNG)
+
+When Traversing a link list we use a while loop and rely on next to lead to the next Node or end the loop.
 
 - [Read: What’s a Linked List, Anyway pt1](https://medium.com/basecs/whats-a-linked-list-anyway-part-1-d8b7e6508b9d)
 
