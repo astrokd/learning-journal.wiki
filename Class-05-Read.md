@@ -2,7 +2,11 @@
 - [Read: Linked Lists](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-05/resources/singly_linked_list.html)
 
 # Linked Lists
-Are **Nodes** linked with a pointer to the next Node, the last node pointer is null (aka Tail).  The first node in the list is called the **Head**
+Linked Lists are a type of Data Structure made up of **Nodes** that have a pointer to the next Node in the list, the last node pointer is null (aka Tail).  The first node in the list is called the **Head**
+
+Two types of Linked Lists are Singly and Doubly, Singly only points to the next node in the list and Doubly points to the next and previous.
+
+![SinglyLinkedList](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-05/resources/images/LinkedList1.PNG)
 
 - [Read: What’s a Linked List, Anyway pt1](https://medium.com/basecs/whats-a-linked-list-anyway-part-1-d8b7e6508b9d)
 
