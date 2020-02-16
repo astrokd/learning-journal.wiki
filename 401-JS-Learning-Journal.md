@@ -11,7 +11,7 @@
 - [Read 09](https://github.com/astrokd/learning-journal/wiki/Class-09-Read) : API Server
 - [No Read 10]()
 - [Read 11](https://github.com/astrokd/learning-journal/wiki/Class-11-Read) : Authentication
-- [Read 12](https://github.com/astrokd/learning-journal/wiki/Class-12-Read)
+- [Read 12](https://github.com/astrokd/learning-journal/wiki/Class-12-Read) : OAuth
 - [Read 13](https://github.com/astrokd/learning-journal/wiki/Class-13-Read)
 - [Read 14](https://github.com/astrokd/learning-journal/wiki/Class-14-Read)
 - [No Read 15]()
