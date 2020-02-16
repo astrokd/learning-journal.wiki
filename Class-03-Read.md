@@ -1,3 +1,5 @@
+# Data Modeling & NoSQL Databases
+
 [https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-03/DISCUSSION.md](https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-03/DISCUSSION.md)
 
 # Data Modeling & NoSQL Databases
