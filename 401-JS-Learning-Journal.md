@@ -18,4 +18,4 @@
 - [Read 16](https://github.com/astrokd/learning-journal/wiki/Class-16-Read) : Event Driven Applications
 - [Read 17](https://github.com/astrokd/learning-journal/wiki/Class-17-Read) : TCP Servers
 - [Read 18](https://github.com/astrokd/learning-journal/wiki/Class-18-Read) : Socket.io
-- [Read 19](https://github.com/astrokd/learning-journal/wiki/Class-19-Read)
+- [Read 19](https://github.com/astrokd/learning-journal/wiki/Class-19-Read) : Message Queues
