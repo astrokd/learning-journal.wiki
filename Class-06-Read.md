@@ -5,7 +5,7 @@
 
 HTTP stands for Hyper Text Transfer Protocol.  
 
-HTTP/1.1 request format fist line contains Method, URL, HTTP Version, then Headers.
+HTTP/1.1 request format fist line contains **Method, URL, HTTP Version**, then Headers.
 
 Headers are a key:value pair and each are on their own line.
 
@@ -29,6 +29,7 @@ Content-Length: 58
 
 {"title":"kata","content":"get 100 points on hacker rank"}
 ```
+HTTP Responses are like Request, first line has **HTTP Version, Status Code, and Status Message**.  
 
 *Example HTTP Response*
 ```http
