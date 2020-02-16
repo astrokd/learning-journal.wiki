@@ -36,6 +36,8 @@ Big O of Space for above is O(1) because there is no additional space used.
 
 - [Read: What’s a Linked List, Anyway pt2](https://medium.com/basecs/whats-a-linked-list-anyway-part-2-131d96f71996)
 
+![https://miro.medium.com/max/3028/1*FC0XX0-9Vx7yCS0dTS2Zrw.jpeg](https://miro.medium.com/max/3028/1*FC0XX0-9Vx7yCS0dTS2Zrw.jpeg)
+
 
 **From class** - Link list in JS
 ```javascript
