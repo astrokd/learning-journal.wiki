@@ -1,6 +1,6 @@
 
 - [Read 01](https://github.com/astrokd/learning-journal/wiki/Class-01-Read) : Node Ecosystem, TDD, CI/CD
-- [Read 02](https://github.com/astrokd/learning-journal/wiki/Class-02-Read)
+- [Read 02](https://github.com/astrokd/learning-journal/wiki/Class-02-Read) : Classes, Inheritance, Functional Programming
 - [Read 03](https://github.com/astrokd/learning-journal/wiki/Class-03-Read)
 - [Read 04](https://github.com/astrokd/learning-journal/wiki/Class-04-Read)
 - [Read Linked List](https://github.com/astrokd/learning-journal/wiki/Linked-List)
