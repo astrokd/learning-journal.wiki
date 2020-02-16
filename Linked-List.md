@@ -37,9 +37,9 @@ Big O of Space for above is O(1) because there is no additional space used.
 - [Read: What’s a Linked List, Anyway pt2](https://medium.com/basecs/whats-a-linked-list-anyway-part-2-131d96f71996)
 
 ![https://miro.medium.com/max/3028/1*FC0XX0-9Vx7yCS0dTS2Zrw.jpeg](https://miro.medium.com/max/3028/1*FC0XX0-9Vx7yCS0dTS2Zrw.jpeg)
-O(n^2) ---->
-O(n) ----> sloping straight line : linear :: as the size the input grows the space and time grows linearly.
-O(1) ----> flat line : constant time :: it always takes the same amount of time to run this algorithm.
+- O(n<sup>2</sup>) ----> exponentially sloping line : space and time grows exponentially.
+- O(n) ----> sloping straight line : linear :: as the size of the input grows the space and time grows linearly.
+- O(1) ----> flat line : constant time :: it always takes the same amount of time to run this algorithm.
 
 
 **From class** - Link list in JS
