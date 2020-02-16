@@ -34,12 +34,25 @@ Big O of Space for above is O(1) because there is no additional space used.
 
 - [Read: What’s a Linked List, Anyway pt1](https://medium.com/basecs/whats-a-linked-list-anyway-part-1-d8b7e6508b9d)
 
+> Abstraction isn’t magic, it’s just the simplicity of hiding away things that you don’t need to see or deal with all of the time. 
+
+### Linked List Advantages
+Linked list don't need contiguous memory allocation
+Linked Lists are **dynamic data structures**
+
+
 - [Read: What’s a Linked List, Anyway pt2](https://medium.com/basecs/whats-a-linked-list-anyway-part-2-131d96f71996)
 
 ![https://miro.medium.com/max/3028/1*FC0XX0-9Vx7yCS0dTS2Zrw.jpeg](https://miro.medium.com/max/3028/1*FC0XX0-9Vx7yCS0dTS2Zrw.jpeg)
+
 - **O(n<sup>2</sup>)** ----> exponentially sloping line : space and time grows exponentially.
 - **O(n)** ----> sloping straight line : linear :: as the size of the input grows the space and time grows linearly.
 - **O(1)** ----> flat line : constant time :: it always takes the same amount of time to run this algorithm.
+
+To grow a linked you need to rearrange pointers.  To add a new value to a link list we need to find the head, make node with new value and pointer to first (head) node in list. 
+
+### Linked list Cons
+Efficient to add and remove most elements but slow to search for single element.
 
 
 **From class** - Link list in JS
