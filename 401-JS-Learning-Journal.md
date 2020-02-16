@@ -3,6 +3,7 @@
 - [Read 02](https://github.com/astrokd/learning-journal/wiki/Class-02-Read)
 - [Read 03](https://github.com/astrokd/learning-journal/wiki/Class-03-Read)
 - [Read 04](https://github.com/astrokd/learning-journal/wiki/Class-04-Read)
+- [Read Linked List](https://github.com/astrokd/learning-journal/wiki/Linked-List)
 - [Read 05](https://github.com/astrokd/learning-journal/wiki/Class-05-Read)
 - [Read 06](https://github.com/astrokd/learning-journal/wiki/Class-06-Read)
 - [Read 07](https://github.com/astrokd/learning-journal/wiki/Class-07-Read)
