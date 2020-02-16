@@ -14,6 +14,8 @@ Two types of Linked Lists are **Singly** and **Doubly**, Singly only points to t
 
 When Traversing a link list we use a **while loop** and rely on next to lead to the next Node or end the loop.
 
+**Includes**
+
 Pseudo code for a method that checks if a value is included in a linked list.
 ```
 ALGORTIHM Includes (value)
@@ -33,6 +35,21 @@ ALGORTIHM Includes (value)
 Big O of Time for above is O(n) because it might travers the whole list.
 Big O of Space for above is O(1) because there is no additional space used.
 
+
+
+**Adding**
+Pseudo code for a method that add to a linked list
+```
+ALGORITHM Add(newNode)
+		// INPUT <-- Node to add 
+		// OUTPUT<-- No output
+
+			Current <-- Head
+			newNode.Next <-- Head
+			Head <-- newNode
+			Current <-- Head
+```
+Big O here is O(1)
 
 - [Read: What’s a Linked List, Anyway pt1](https://medium.com/basecs/whats-a-linked-list-anyway-part-1-d8b7e6508b9d)
 
