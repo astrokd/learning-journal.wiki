@@ -1,7 +1,7 @@
 # Node Ecosystem, TDD, CI/CD
 [https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-01/DISCUSSION.md](https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-01/DISCUSSION.md)
 
-### As a developer keep you file system organized.  
+### As a developer keep your file system organized.  
 - File naming
 - keep projects in one place
 - use version control
@@ -9,6 +9,7 @@
 
 ### Node.js
 > Node.js is an open source framework for writing javascript on your operating system.
+It is a tool for writing JS outside the browser.  Written in C and C++, for writing synchronous and an async functions.
 
 ### Package.json
 > The `package.json` file is used to describe and configure a Node.js package.
