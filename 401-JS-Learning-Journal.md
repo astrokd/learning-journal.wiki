@@ -7,7 +7,7 @@
 - [Read 05](https://github.com/astrokd/learning-journal/wiki/Class-05-Read)
 - [Read 06](https://github.com/astrokd/learning-journal/wiki/Class-06-Read) : HTTP and REST
 - [Read 07](https://github.com/astrokd/learning-journal/wiki/Class-07-Read) : Express
-- [Read 08](https://github.com/astrokd/learning-journal/wiki/Class-08-Read)
+- [Read 08](https://github.com/astrokd/learning-journal/wiki/Class-08-Read) : Express Routing & Connected API
 - [Read 09](https://github.com/astrokd/learning-journal/wiki/Class-09-Read)
 - [No Read 10]()
 - [Read 11](https://github.com/astrokd/learning-journal/wiki/Class-11-Read)
