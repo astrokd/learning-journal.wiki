@@ -12,7 +12,7 @@
 - [No Read 10]()
 - [Read 11](https://github.com/astrokd/learning-journal/wiki/Class-11-Read) : Authentication
 - [Read 12](https://github.com/astrokd/learning-journal/wiki/Class-12-Read) : OAuth
-- [Read 13](https://github.com/astrokd/learning-journal/wiki/Class-13-Read)
+- [Read 13](https://github.com/astrokd/learning-journal/wiki/Class-13-Read) : Bearer Authorization
 - [Read 14](https://github.com/astrokd/learning-journal/wiki/Class-14-Read)
 - [No Read 15]()
 - [Read 16](https://github.com/astrokd/learning-journal/wiki/Class-16-Read)
