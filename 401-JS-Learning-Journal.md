@@ -16,3 +16,7 @@
 - [Read 17](https://github.com/astrokd/learning-journal/wiki/Class-17-Read) : TCP Servers
 - [Read 18](https://github.com/astrokd/learning-journal/wiki/Class-18-Read) : Socket.io
 - [Read 19](https://github.com/astrokd/learning-journal/wiki/Class-19-Read) : Message Queues
+- [Read 26](https://github.com/astrokd/learning-journal/wiki/Class-26-Read) : Component Based UI
+- [Read 27](https://github.com/astrokd/learning-journal/wiki/Class-27-Read) : React Testing and Deployment
+- [Read 28](https://github.com/astrokd/learning-journal/wiki/Class-28-Read) : Props and State
+- [Read 29](https://github.com/astrokd/learning-journal/wiki/Class-29-Read) : Component Composition
