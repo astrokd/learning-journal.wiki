@@ -2,8 +2,6 @@
 
 [https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-03/DISCUSSION.md](https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-03/DISCUSSION.md)
 
-# Data Modeling & NoSQL Databases
-
 ### To boost software readability and maintainability it is important to follow several practices;
 1. Numbers should be used when the data could support arithmetic operations. 
 2. Arrays should be used to bundle multiple pieces of like data.
