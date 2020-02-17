@@ -18,12 +18,12 @@ HTTP/1.1 request format fist line contains **Method, URL, HTTP Version**, then H
 Headers are a key:value pair and each are on their own line.
 
 ### Typical HTTP Methods
-**HTTP Method**|**Request Has Body**|**Response Has Body**|**Safe**|**Idempotent**|**Cacheable**|**Function**
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-GET|No|Yes|Yes|Yes|Yes|Retrieve a resource
-POST|Yes|Yes|No|No|Yes|Create a resource
-PUT|Yes|Yes|No|Yes|No|Update a resource
-DELETE|No|Yes|No|Yes|No|Delete a resource
+**HTTP Method**|**Request Has Body**|**Response Has Body**|**Safe**|**Idempotent**|**Cacheable**
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+GET|No|Yes|Yes|Yes|Yes
+POST|Yes|Yes|No|No|Yes
+PUT|Yes|Yes|No|Yes|No
+DELETE|No|Yes|No|Yes|No
 
 *Example HTTP Request*
 ```http
