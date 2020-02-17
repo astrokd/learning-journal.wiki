@@ -81,5 +81,5 @@ RESTful endpoints return data in the JSON format.
   - [what is ReST](https://restfulapi.net/)
   - [swagger documentation](https://swagger.io/docs/)
   - [swagger editor](https://editor.swagger.io/)
-  - [http reference](https://code-maze.com/the-http-reference/)
-  - [rest reference](https://www.restapitutorial.com/lessons/httpmethods.html)
+  - [http reference](https://code-maze.com/the-http-reference/) - status codes
+  - [rest reference](https://www.restapitutorial.com/lessons/httpmethods.html) - verbs
