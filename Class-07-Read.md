@@ -1,7 +1,9 @@
 # Express
 [https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-07/DISCUSSION.md](https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-07/DISCUSSION.md)
 
+Express Routing
 
+Express Middleware
 
 
 
