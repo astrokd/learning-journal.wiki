@@ -3,6 +3,15 @@
 # Readings: HTTP and REST
 [ietf.org HTTP](https://tools.ietf.org/html/rfc7231)
 
+> Each Hypertext Transfer Protocol (HTTP) message is either a request
+   or a response.  A server listens on a connection for a request,
+   parses each message received, interprets the message semantics in
+   relation to the identified request target, and responds to that
+   request with one or more response messages.  A client constructs
+   request messages to communicate specific intentions, examines
+   received responses to see if the intentions were carried out, and
+   determines how to interpret the results. 
+
 HTTP stands for Hyper Text Transfer Protocol.  
 
 ### HTTP Requests
