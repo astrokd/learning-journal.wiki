@@ -52,7 +52,7 @@ Connection: close
 ### REST
 REST stands for REpresentational State transfer, 
 
-REST lets you perform CRUD operations over HTTP. 
+REST lets you perform CRUD operations over HTTP. By addressing a RESTful Endpoint with a proper method.
 
 **REST Method**|**CRUD Operation**
 :-----:|:-----:
@@ -61,6 +61,10 @@ POST|CREATE
 PUT|UPDATE
 PATCH|UPDATE
 DESTROY|DELETE
+
+RESTful endpoints return data in the JSON format.
+
+> The standard for documenting REST APIs is with a "live" documentation system: Open API (formerly "Swagger")
 
 **Additional Resources**
 - Videos
