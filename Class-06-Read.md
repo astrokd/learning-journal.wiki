@@ -5,6 +5,7 @@
 
 HTTP stands for Hyper Text Transfer Protocol.  
 
+### HTTP Requests
 HTTP/1.1 request format fist line contains **Method, URL, HTTP Version**, then Headers.
 
 Headers are a key:value pair and each are on their own line.
@@ -29,6 +30,8 @@ Content-Length: 58
 
 {"title":"kata","content":"get 100 points on hacker rank"}
 ```
+
+### HTTP Response
 HTTP Responses are like Request, first line has **HTTP Version, Status Code, and Status Message**.  
 
 *Example HTTP Response*
@@ -45,6 +48,18 @@ Connection: close
 
 {"id":"1234123412341324","title":"kata","content":"get 100 points on hacker rank"}
 ```
+
+### REST
+REST stands for REpresentational State transfer, 
+
+REST lets you perform CRUD operations over HTTP. 
+
+**REST Method**|**CRUD Operation**
+:-----:|:-----:|:-----:
+GET|READ
+POST|CREATE
+PUT|UPDATE
+PATCH|UPDATE
 
 **Additional Resources**
 - Videos
