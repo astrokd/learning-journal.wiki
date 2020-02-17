@@ -55,11 +55,12 @@ REST stands for REpresentational State transfer,
 REST lets you perform CRUD operations over HTTP. 
 
 **REST Method**|**CRUD Operation**
-:-----:|:-----:|:-----:
+:-----:|:-----:
 GET|READ
 POST|CREATE
 PUT|UPDATE
 PATCH|UPDATE
+DESTROY|DELETE
 
 **Additional Resources**
 - Videos
