@@ -12,8 +12,6 @@
    received responses to see if the intentions were carried out, and
    determines how to interpret the results. 
 
-HTTP stands for Hyper Text Transfer Protocol.  
-
 ### HTTP Requests
 HTTP/1.1 request format fist line contains **Method, URL, HTTP Version**, then Headers.
 
