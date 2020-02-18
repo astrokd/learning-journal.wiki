@@ -66,7 +66,6 @@ REST lets you perform CRUD operations over HTTP. By addressing a RESTful Endpoin
 GET|READ
 POST|CREATE
 PUT|UPDATE
-PATCH|UPDATE
 DESTROY|DELETE
 
 RESTful endpoints return data in the JSON format.
