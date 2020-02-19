@@ -1,2 +1,35 @@
 # Express Routing & Connected API
 [https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-08/DISCUSSION.md](https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-08/DISCUSSION.md)
+
+**Manage Routes in separate modules**
+- index.js - Entry Point
+- server.js - Hub, Exported Server
+- models/categories.js - Data Models
+- routes/categories.js - Routers and Handlers
+
+### [using express routing](https://expressjs.com/en/guide/routing.html)
+
+> Routing refers to how app endpoint respond to client requests.
+
+Basic server with route:
+```javascript
+var express = require('express')
+var app = express()
+
+app.get('/', function(req, res) {
+  res.send('hello world')
+})
+```
+
+Different route methods like `app.get`, `app.post`, ...
+
+example route paths based on string.
+
+```javastring
+app.get('/about', function (req, res) {
+  res.send('about')
+})
+```
+
+
+### [express routing](https://scotch.io/tutorials/learn-to-use-the-new-router-in-expressjs-4)
