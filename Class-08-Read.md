@@ -25,11 +25,20 @@ Different route methods like `app.get`, `app.post`, ...
 
 example route paths based on string.
 
+route path to /about
 ```javascript
 app.get('/about', function (req, res) {
   res.send('about')
 })
 ```
+
+route path will match anything with an “a” in it.
+```javascript
+app.get(/a/, function (req, res) {
+  res.send('/a/')
+})
+```
+
 
 
 ### [express routing](https://scotch.io/tutorials/learn-to-use-the-new-router-in-expressjs-4)
