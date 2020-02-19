@@ -39,6 +39,17 @@ app.get(/a/, function (req, res) {
 })
 ```
 
+```
+Route path: /users/:userId/books/:bookId
+Request URL: http://localhost:3000/users/34/books/8989
+req.params: { "userId": "34", "bookId": "8989" }
+```
 
+
+```javascript
+app.get('/users/:userId/books/:bookId', function (req, res) {
+  res.send(req.params)
+})
+```
 
 ### [express routing](https://scotch.io/tutorials/learn-to-use-the-new-router-in-expressjs-4)
