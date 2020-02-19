@@ -25,7 +25,7 @@ Different route methods like `app.get`, `app.post`, ...
 
 example route paths based on string.
 
-```javastring
+```javascript
 app.get('/about', function (req, res) {
   res.send('about')
 })
