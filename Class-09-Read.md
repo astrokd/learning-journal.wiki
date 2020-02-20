@@ -1,2 +1,25 @@
 # API Server
 [https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-09/DISCUSSION.md](https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-09/DISCUSSION.md)
+
+
+### Express: Router Parameters
+- Parameters on routes
+  - `app.get('/places/:city', (req,res) => {...`
+- middleware on a route
+  - `app.get('/places/:city', getZip, (req,res) => {...`
+- middleware on every request
+  - `app.use(getZip)`
+
+A function can be called when only a route with a city param is called.
+```javascript
+router.param('city', function (req, res, next, id) {
+  console.log('Only runs on routes that have a city param')
+  next()
+})
+```
+Will run here.
+```javascript
+router.get('/places/:city', function (req, res, next) {
+  res.send(`Zip: ${req.body.zip}`);
+})
+```
