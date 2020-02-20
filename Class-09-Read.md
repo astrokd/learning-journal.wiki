@@ -24,3 +24,16 @@ router.get('/places/:city', function (req, res, next) {
 })
 ```
 ### Sub Documents in Mongoose
+
+Mongoose helps provide structure to a NoSQL database.  Mongoose has "Sub Documents" that allow you to create a list of documents within a document.  
+
+Sub Documents are good for supportive data, and allows you to bring in data from other documents with out keeping them connected.
+
+### Joining Data/Documents in Mongo
+
+There are times when data from two different Mongo documents need to be connected realtime, joining noSQL DB isn't really done.
+
+#### Direct Population (References)
+
+### Virtual Joins
+
