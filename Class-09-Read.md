@@ -23,3 +23,4 @@ router.get('/places/:city', function (req, res, next) {
   res.send(`Zip: ${req.body.zip}`);
 })
 ```
+### Sub Documents in Mongoose
