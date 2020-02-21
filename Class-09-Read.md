@@ -34,6 +34,7 @@ Sub Documents are good for supportive data, and allows you to bring in data from
 There are times when data from two different Mongo documents need to be connected realtime, joining noSQL DB isn't really done.
 
 #### Direct Population (References)
+Quicker find but save update and delete require extra management.
 
 ### Virtual Joins
-
+Slow but convenient
