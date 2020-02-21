@@ -3,6 +3,9 @@
 
 SDE Military Apprentice, Amazon Alexa Domains, Healthcare, Medication Management
 
+[linkedin.com/in/nparo](https://www.linkedin.com/in/nparo)
+[github.com/paronicholas](https://github.com/paronicholas)
+
 * What is a code review
   - peer review to find errors or best practice mistakes that you over looked
   - They make you better
@@ -22,4 +25,9 @@ SDE Military Apprentice, Amazon Alexa Domains, Healthcare, Medication Management
   - Build on your own knowledge
   - Learn from you own mistakes and others
   - look code reviews on github for big open source projects
+  - review code of others
+  - review your own code first, and send to someone else before going to code review
+    - broken code in a code review is bad
+    - don't make the same mistakes twice
+
 
