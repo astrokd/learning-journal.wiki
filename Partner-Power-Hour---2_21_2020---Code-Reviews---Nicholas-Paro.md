@@ -6,7 +6,7 @@ Amazon Alexa Domains, Healthcare, Medication Management
 * What is a code review
   - peer review to find errors or best practice mistakes that you over looked
   - They make you better
-* Why
+* Why should I care about code reviews
   - Keep to standards
   - Opportunity to learn how others code
   - helps others gain confidence in your code
@@ -18,5 +18,8 @@ Amazon Alexa Domains, Healthcare, Medication Management
   - Because you are
   - it gets easier
 * How I learned to float
-  - ?
+  - Make them small, 4 or 5 files, keep to one thing
+  - Build on your own knowledge
+  - Learn from you own mistakes and others
+  - look code reviews on github for big open source projects
 
