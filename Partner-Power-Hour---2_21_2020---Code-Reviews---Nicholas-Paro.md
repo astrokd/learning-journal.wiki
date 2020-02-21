@@ -1,6 +1,8 @@
 # Code Reviews - What it's Like and Why Am I Drowning?
-Nicholas Paro
+**Nicholas Paro**
+
 SDE Military Apprentice
+
 Amazon Alexa Domains, Healthcare, Medication Management
 
 * What is a code review
