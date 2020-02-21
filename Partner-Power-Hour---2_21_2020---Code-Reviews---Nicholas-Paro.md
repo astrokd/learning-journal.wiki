@@ -4,6 +4,7 @@
 SDE Military Apprentice, Amazon Alexa Domains, Healthcare, Medication Management
 
 [linkedin.com/in/nparo](https://www.linkedin.com/in/nparo)
+
 [github.com/paronicholas](https://github.com/paronicholas)
 
 * What is a code review
