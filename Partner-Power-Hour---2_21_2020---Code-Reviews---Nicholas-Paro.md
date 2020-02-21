@@ -10,6 +10,7 @@ SDE Military Apprentice, Amazon Alexa Domains, Healthcare, Medication Management
 * What is a code review
   - peer review to find errors or best practice mistakes that you over looked
   - They make you better
+  - often required
 * Why should I care about code reviews
   - Keep to standards
   - Opportunity to learn how others code
