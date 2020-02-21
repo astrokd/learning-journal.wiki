@@ -1,9 +1,7 @@
 # Code Reviews - What it's Like and Why Am I Drowning?
 **Nicholas Paro**
 
-SDE Military Apprentice
-
-Amazon Alexa Domains, Healthcare, Medication Management
+SDE Military Apprentice, Amazon Alexa Domains, Healthcare, Medication Management
 
 * What is a code review
   - peer review to find errors or best practice mistakes that you over looked
