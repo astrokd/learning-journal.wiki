@@ -7,3 +7,11 @@
   * filter
   * splice
   * includes
+  * join
+  * split
+
+- RegEx
+  - test
+  - match
+  - replace
+
