@@ -1,3 +1,7 @@
+- Data Types . [developer.mozilla.org/../Data_structures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
+- Logic Operators
+- 
+
 - Functions
   - Definitions
     - `const f = function(a) {console.log(a + 2);};`
