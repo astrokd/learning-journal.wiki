@@ -1,9 +1,13 @@
 - Functions
-  - Definitions . `const f = function(a) {console.log(a + 2);};`
-  - Declare . `function g(a, b) {return a * b * 3.5;}`
+  - Definitions
+    - `const f = function(a) {console.log(a + 2);};`
+    - [developer.mozilla.org/.../Operators/function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function)
+  - Declare
+    - `function g(a, b) {return a * b * 3.5;}`
+    - [developer.mozilla.org/.../function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)
   - Arrow
     - `let h = a => a % 3;`
-    - [developer.mozilla.org/.../Reference/Functions/Arrow_functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
+    - [developer.mozilla.org/.../Functions/Arrow_functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
 
 
 - Array methods
