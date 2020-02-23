@@ -7,6 +7,8 @@ Storing user data in in a database should be protected from anything getting acc
 
 ## Cryptography
 
+Cryptography is the science of encoding messages.
+
 [GNU Collaborative International Dictionary of English](http://gcide.gnu.org.ua/)
 
 ## Hash Algorithms
