@@ -41,6 +41,6 @@ let decoded = base64.decode(encoded); // someusername:P@55w0rD!
 
 ### Bookmark / Skim
 - [basic auth](https://en.wikipedia.org/wiki/Basic_access_authentication)
-- [intro to jwt](https://jwt.io/introduction/)
+- [intro to jwt](https://jwt.io/introduction/) | JSON Web Token
 - [OWASP auth cheatsheet](https://owasp.org/www-project-cheat-sheets/cheatsheets/Authentication_Cheat_Sheet.html)
-- [bcrypt docs](https://www.npmjs.com/package/bcrypt)
+- [bcrypt docs](https://www.npmjs.com/package/bcrypt) | npm package
