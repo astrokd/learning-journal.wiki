@@ -38,3 +38,9 @@ let string = 'someusername:P@55w0rD!';
 let encoded = base64.encode(string); // c29tZXVzZXJuYW1lOlBANTV3MHJEIQ==
 let decoded = base64.decode(encoded); // someusername:P@55w0rD!
 ```
+
+### Bookmark / Skim
+- [basic auth](https://en.wikipedia.org/wiki/Basic_access_authentication)
+- [intro to jwt](https://jwt.io/introduction/)
+- [OWASP auth cheatsheet](https://owasp.org/www-project-cheat-sheets/cheatsheets/Authentication_Cheat_Sheet.html)
+- [bcrypt docs](https://www.npmjs.com/package/bcrypt)
