@@ -1,4 +1,6 @@
 
+[Jest](https://jestjs.io/en/)
+
 ```javascript
 describe ('test this', () => {
   it('when this test does this', () => {
@@ -6,3 +8,5 @@ describe ('test this', () => {
   }
 }
 ```
+
+[Jest cheatsheet](https://devhints.io/jest)
