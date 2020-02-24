@@ -38,6 +38,7 @@
   - match
   - replace
 
-- Class
+- Classes
+  - [MDN Classes reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
   - `class ClassName { constructor(value) {this.value = value}`
 
