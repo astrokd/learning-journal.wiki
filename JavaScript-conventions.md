@@ -38,3 +38,6 @@
   - match
   - replace
 
+- Class
+  - `class ClassName { constructor(value) {this.value = value}`
+
