@@ -1,5 +1,3 @@
-# Stacks and Queues
-
 ## Stacks
 
 **FILO** == First in Last out
