@@ -21,6 +21,11 @@
     - [developer.mozilla.org/.../Global_Objects/Array/forEach](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
   * reduce
   * push
+  * pop
+  * shift
+    - removes
+  * unshift
+    - addes
   * map
   * filter
   * splice
