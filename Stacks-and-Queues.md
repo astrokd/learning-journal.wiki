@@ -6,7 +6,7 @@ Has a top and everything else
 
 ### Methods
 
-- peek == get top of stack
+- peek == get top of stack with stack.storage[0]
 - pop == remove from top of stack using [array shift](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
 - push == add to top of stack using [array unshift](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/unshift)
 
@@ -18,6 +18,6 @@ Has a Front, Back, and everything else
 
 ### Methods
 
-- peek == get front of queue
+- peek == get front of queue with queue.storage[0]
 - enqueue == add to back using [array push](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
 - dequeue == remove from front using [array shift](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
