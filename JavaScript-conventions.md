@@ -1,7 +1,8 @@
 
 - Data Types . [developer.mozilla.org/.../Data_structures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
 - Logic Operators . [https://developer.mozilla.org/.../Operators/Logical_Operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_Operators)
-- Arithmetic Operators . [developer.mozilla.org/.../Operators/Arithmetic_Operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Arithmetic_Operators)
+- Arithmetic Operators . [MDN /Operators/Arithmetic_Operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Arithmetic_Operators)
+- Conditional Operators . [MDN Reference/Operators/Conditional_Operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
 
 - Functions
   - Definitions
