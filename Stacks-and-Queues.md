@@ -30,3 +30,10 @@ Has a Front, Back, and everything else
 - peek == get front of queue with queue.storage[0]
 - enqueue == add to back using [array push](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
 - dequeue == remove from front using [array shift](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
+
+| Queue        | Array         | Linked List |
+|--------------|---------------|-------------|
+| peek()       | this.front    |             |
+| dequeue()    | .shift()      |             |
+| enqueue(val) | .push(val)    |             |
+| isEmpty()    | .length !== 0 |             |
