@@ -1,5 +1,7 @@
 ## Stacks
 
+A recursive data structure
+
 **FILO** == First in Last out
 
 Has a top and everything else
@@ -20,6 +22,7 @@ Has a top and everything else
 | isEmpty() | .length !== 0 |             |
 
 ## Queue
+a non-recursive data structure
 
 **FIFO** == First in First out
 
