@@ -10,17 +10,19 @@ Has a top and everything else
 - pop == remove from top of stack using [array shift](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
 - push == add to top of stack using [array unshift](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/unshift)
 
-+--+--+--+--+--+
-| Stack | Array | Linked List |  |  |
-+--+--+--+--+--+
-| peek |  |  |  |  |
-+--+--+--+--+--+
-| pop |  |  |  |  |
-+--+--+--+--+--+
-| push |  |  |  |  |
-+--+--+--+--+--+
-| isEmpty |  |  |  |  |
-+--+--+--+--+--+
+[Table generator](https://www.tablesgenerator.com/text_tables#)
+
++-----------+---------------+-------------+
+| Stack     | Array         | Linked List |
++-----------+---------------+-------------+
+| peek()    | this.top      |             |
++-----------+---------------+-------------+
+| pop()     | .shift()      |             |
++-----------+---------------+-------------+
+| push(val) | .unshift(val) |             |
++-----------+---------------+-------------+
+| isEmpty() | .length !== 0 |             |
++-----------+---------------+-------------+
 
 ## Queue
 
