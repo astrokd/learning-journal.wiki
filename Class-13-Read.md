@@ -32,5 +32,7 @@ JWT can be used for Authorization and Information Exchange.
 
 
 -[Video: JWTs Explained](https://www.youtube.com/watch?v=926mknSW9Lo)
-JWT is Compact, fast and self contained
+JWT is Compact, fast and self contained,
+
+Structure: <aaaaHEADERaaaa>.<bbbbPayloadbbbb>.<ccccSignatureccccc>
 
