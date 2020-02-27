@@ -26,6 +26,10 @@ function tokenIsValid(token) {
 ```
 > from [jwt.io/introduction/](https://jwt.io/introduction/)
 
-JSON Web Tokens are an open standard for securely sending information.  JWTs are digitally signed so the generator can be trusted and the wasn't modified during transport
+JSON Web Tokens (JWT) are an open standard for securely sending information.  JWTs are digitally signed so the generator can be trusted and the wasn't modified during transport.
 
+JWT can be used for Authorization and Information Exchange.
+
+
+-[Video: JWTs Explained](https://www.youtube.com/watch?v=926mknSW9Lo)
 
