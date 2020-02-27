@@ -13,3 +13,12 @@ An example of this is logging on a site with another login from a second site (g
 
 ## How does OAuth work
 
+User clicks an <a> tag that links to an Auth server of a OAuth provider, the link contains information in a query string that is needed by the OAuth server, typically it includes:
+  - `response_type = code`
+  - `client_id = <client id provided by OAuth provider>`
+  - `redirect_uri=<your redirect uri, like a route on your express server>` 
+  - `scope=<list of scopes>` 
+  - `state=<anything you want>`
+
+
+
