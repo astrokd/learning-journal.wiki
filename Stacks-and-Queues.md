@@ -1,22 +1,30 @@
+[https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-10/resources/stacks_and_queues.html](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-10/resources/stacks_and_queues.html)
+
 ## Stacks
 
 Is a data structure that consists of nodes that each node references the next node.
 
 ### terminology
-- Push - nodes put into the stack are pushed
-- Pop - nodes removed from stack are said to be popped, pop on an empty stack returns null
+- Push - nodes put into the stack are pushed - O(1)
+- Pop - nodes removed from stack are said to be popped, - O(1) - pop on an empty stack returns null
 - Top - the top of the stack
-- Peek - to peek is to view the top node
+- Peek - to peek is to view the top node - O(1)
 
-**FILO** First In Last Out
-
-**LIFO** Last In First Out
+#### Stacks follow these concepts
+- **FILO** First In Last Out
+- **LIFO** Last In First Out
 
 ### Stack Visualization
 ![Stack visual](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-10/resources/images/stack1.PNG)
 
+## Queues
 
-
+### terminology
+- Enqueue - add to queue
+- Dequeue - remove from queue
+- Front - front of queue
+- Rear - last node in queue
+- Peek - to peek is to view the top or Front node 
 
 
 
