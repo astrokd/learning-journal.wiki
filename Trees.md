@@ -5,11 +5,29 @@
 ### Common Terms
 - Node - a individual item that makes up the data structure
 - Root - The top or first Node in the tree
-- Left Child - 
-- Right Child
-- Edge
-- Leaf
-- Height
+- Left Child - the node that is to the left of the root or node
+- Right Child - the node that is positioned to the right of a root or node
+- Edge - the edge in a tree is the link between a parent and child node
+- Leaf - a leaf is a node with no children
+- Height - is the number of edges from the root to the bottommost node
 
 ### Tree Visual
 ![sample tree](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-15/resources/images/BinaryTree1.PNG)
+
+## Traversals
+There are 2 categories of traversals, Depth first and Breadth first
+
+### Depth First
+ - Pre-order: root >> left >> right
+ - In-order: left >> root >> right
+ - Post-order: left >> right >> root
+
+#### Pre-order
+```
+ALGORITHM preOrder(root)
+  OUTPUT <-- root.value
+  if root.left is not NULL
+      preOrder(root.left)
+  if root.right is not NULL
+      preOrder(root.right)
+``
