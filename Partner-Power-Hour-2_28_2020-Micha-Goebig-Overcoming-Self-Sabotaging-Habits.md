@@ -1,0 +1,28 @@
+# Permission to succeed
+
+[https://www.michagoebig.com/](https://www.michagoebig.com/)
+
+Self Sabotage,
+
+- self pity is a good indicator
+  - being the victim, I should have done this or that
+- negative self talk
+  - Figure it out as a go, I'm a slow learner
+- Comparison
+  - looking at others
+- Retail therapy
+  - buying things to feel happy, short lived
+- Giving Up
+  - seeing setbacks as the 
+- Suppression
+  - doing something else when you should be do one thing
+  
+ it sounds like the truth, learn to step into your fears
+Step out of the comfort zone to grow
+
+Why? to get back into comfort zone
+
+What to do, recognizing when you are self sabotaging
+
+Fear of failure, fear of success
+
