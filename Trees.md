@@ -15,16 +15,14 @@
 ![sample tree](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-15/resources/images/BinaryTree1.PNG)
 
 ## Traversals
-There are 2 categories of traversals, Depth first and Breadth first
+There are 2 categories of traversals, Depth first and Breadth first.  A common way to traverse a tree is to use recursion.
 
 ### Depth First
  - Pre-order: root >> left >> right .   (root first)
  - In-order: left >> root >> right
  - Post-order: left >> right >> root
 
-A common way to traverse a tree is to use recursion.
-
-#### Pre-order
+#### Pre-order Pseudocode
 ```go
 ALGORITHM preOrder(root)
   OUTPUT <-- root.value
@@ -32,4 +30,28 @@ ALGORITHM preOrder(root)
       preOrder(root.left)
   if root.right is not NULL
       preOrder(root.right)
+```
+
+A Call Stack is used to keep track of the nodes in the tree while traversing.
+
+### Breadth First
+
+#### Pseudocode
+```go
+ALGORITHM breadthFirst(root)
+// INPUT  <-- root node
+// OUTPUT <-- front node of queue to console
+
+  Queue breadth <-- new Queue()
+  breadth.enqueue(root)
+
+  while breadth.peek()
+    node front = breadth.dequeue()
+    OUTPUT <-- front.value
+
+    if front.left is not NULL
+      breadth.enqueue(front.left)
+
+    if front.right is not NULL
+      breadth.enqueue(front.right)
 ```
