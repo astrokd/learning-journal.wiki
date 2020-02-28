@@ -30,4 +30,4 @@ ALGORITHM preOrder(root)
       preOrder(root.left)
   if root.right is not NULL
       preOrder(root.right)
-``
+```
