@@ -55,3 +55,5 @@ ALGORITHM breadthFirst(root)
     if front.right is not NULL
       breadth.enqueue(front.right)
 ```
+
+## Binary Trees
