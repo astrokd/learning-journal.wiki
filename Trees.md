@@ -57,3 +57,8 @@ ALGORITHM breadthFirst(root)
 ```
 
 ## Binary Trees
+A Binary Search Tree (BST) is a tree that has a structure attached to it, large values are placed to the right of the node and smaller to the left.
+
+### Big O
+The Big O time complexity of a BST operation is O(h), h == height.
+The Big O space complexity of a BST operation is O(1), no space is allocated during the search.
