@@ -1,4 +1,4 @@
-# Permission to succeed
+# Permission to Succeed
 
 [https://www.michagoebig.com/](https://www.michagoebig.com/)
 
