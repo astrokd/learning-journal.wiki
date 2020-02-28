@@ -26,3 +26,11 @@ What to do, recognizing when you are self sabotaging
 
 Fear of failure, fear of success
 
+How to unlearn
+you can change your thoughts
+decide to change
+see your vision with what you think you want
+  imagine where you will be
+choose thought
+set your mantra
+
