@@ -18,9 +18,11 @@
 There are 2 categories of traversals, Depth first and Breadth first
 
 ### Depth First
- - Pre-order: root >> left >> right
+ - Pre-order: root >> left >> right .   (root first)
  - In-order: left >> root >> right
  - Post-order: left >> right >> root
+
+A common way to traverse a tree is to use recursion.
 
 #### Pre-order
 ```go
