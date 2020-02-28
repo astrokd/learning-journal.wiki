@@ -1,5 +1,7 @@
 # Permission to Succeed
 
+Micha Goebig
+
 [https://www.michagoebig.com/](https://www.michagoebig.com/)
 
 Self Sabotage,
