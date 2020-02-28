@@ -1,5 +1,28 @@
 ## Stacks
 
+Is a data structure that consists of nodes that each node references the next node.
+
+### terminology
+- Push - nodes put into the stack are pushed
+- Pop - nodes removed from stack are said to be popped, pop on an empty stack returns null
+- Top - the top of the stack
+- Peek - to peek is to view the top node
+
+**FILO** First In Last Out
+
+**LIFO** Last In First Out
+
+### Stack Visualization
+![Stack visual](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-10/resources/images/stack1.PNG)
+
+
+
+
+
+
+
+
+
 A recursive data structure
 
 **FILO** == First in Last out
