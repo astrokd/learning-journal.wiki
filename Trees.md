@@ -23,7 +23,7 @@ There are 2 categories of traversals, Depth first and Breadth first
  - Post-order: left >> right >> root
 
 #### Pre-order
-```
+```python
 ALGORITHM preOrder(root)
   OUTPUT <-- root.value
   if root.left is not NULL
