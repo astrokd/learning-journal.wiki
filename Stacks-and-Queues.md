@@ -26,11 +26,17 @@ Is a data structure that consists of nodes that each node references the next no
 - Rear - last node in queue
 - Peek - to peek is to view the top or Front node 
 
+#### Queues follow these concepts
+- **FIFO** First In First Out
+- **LIFO** Last In Last Out
+
+### Queue Visualization
+![Queue visual](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-10/resources/images/Queue.PNG)
 
 
+-------------------
 
-
-
+Stacks
 A recursive data structure
 
 **FILO** == First in Last out
