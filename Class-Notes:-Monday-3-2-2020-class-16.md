@@ -50,3 +50,9 @@ event comes by default and so does fs
 files test
 11:24 files.js file 
 promisify
+
+11:35 mock everything in fs
+how to mock fs
+
+11:44 testing of mock of files system
+
