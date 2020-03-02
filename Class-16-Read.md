@@ -4,6 +4,7 @@
 Event Driven Programming is software that respond to events.  Either after something finishes or because something happened
 
 ### Emitting Events
+Something was done
 ```javascript
 let SQL = "DELETE FROM sometable WHERE id = $1"
 let values = [request.query.id];
