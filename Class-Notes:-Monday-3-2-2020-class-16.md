@@ -30,3 +30,8 @@ return
 
 }
 
+10:40 code challenge class 16 fizz buzz tree
+
+10:43 Event driven programming
+
+10:50 Node has its own event system
