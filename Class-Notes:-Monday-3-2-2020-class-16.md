@@ -35,3 +35,18 @@ return
 10:43 Event driven programming
 
 10:50 Node has its own event system
+
+10.59 emit example
+publish and subscribe
+
+11:06 lab . fs
+event comes by default and so does fs
+
+11:16  testing of events in a logger 
+
+11:19 jest.mock('fs')
+
+11:21 no mock
+files test
+11:24 files.js file 
+promisify
