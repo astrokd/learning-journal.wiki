@@ -1,2 +1,2 @@
 - [Class 16]()
-- [Class 17]()
+- [Class 17](https://github.com/astrokd/learning-journal/wiki/Class-Notes:-Monday-3-3-2020-class-17)
