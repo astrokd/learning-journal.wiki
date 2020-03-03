@@ -42,3 +42,7 @@ Dynamic programming use space to trade off time
 buffer is just a sequence of bytes
 trim removes white space
 10:17 linefeed
+
+10:25 promisify async aeaits a function
+
+10:29 try catch in async await function
