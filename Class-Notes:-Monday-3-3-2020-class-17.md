@@ -46,3 +46,7 @@ trim removes white space
 10:25 promisify async aeaits a function
 
 10:29 try catch in async await function
+
+10:40 testing for files
+
+10:48 live test with node app.js
