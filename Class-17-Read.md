@@ -3,8 +3,11 @@
 
 ## Event Queues
 
+EventEmitter's are a way of handling async events.  
 
 ## OSI Model
+
+The OSI model is a conceptual model for describing how networks work.  the model still works to help describe network processes but not every network uses all seven layer, HTTP skips presentation and session and is on the transport layer.
 
 | # | Layer | Protocol Data Unit | Function | Examples |
 | --- | ---- | ----- | ----- | ----- |
@@ -18,9 +21,20 @@
 
 ## Internet Protocol Suite
 
+Used to describe network communication and data exchange, often referred to a **TCP/IP**.
+
 | Layer | Function | Examples |
 | ---- | ---- | ---- |
 | Application | Provides high level data exchange for use in user application development |  HTTP, SMTP, FTP, DHCP |
 | Transport | Provides process to process data exchange | TCP, UDP, µTP|
 | Internet | Maintains computer addressing and identification and manages packet routing | IPv4, IPv6, ICMP |
 | Link layer | Used to move packets between two different hosts | MAC, ARP, DSL, Ethernet |
+
+**TCP** Transmission Control Protocol
+Creates a two way communication between two hosts.
+
+TCP Header
+
+[Video: TCP Handshakes Explained](https://www.youtube.com/watch?v=xMtP5ZB3wSk)
+
+[node-js-tcp-server-client-promisify](https://techbrij.com/node-js-tcp-server-client-promisify)
