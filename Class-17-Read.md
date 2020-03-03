@@ -33,7 +33,24 @@ Used to describe network communication and data exchange, often referred to a **
 **TCP** Transmission Control Protocol
 Creates a two way communication between two hosts.
 
-TCP Header
+#### TCP Header
+
+```
+Byte 0: Source port
+Byte 3: Destination port
+Byte 4: Sequence number
+Byte 8: Acknowledgement number
+Byte 12: Data Offset, NS flag, and 3 undefined bits
+Byte 13: CWR, ECE, URG, ACK, PSH, RST, SYN, and FYN flags
+Byte 14: Window size
+Byte 16: Checksum
+Byte 18: Urgent pointer
+Byte 20: Options
+```
+
+#### Connection Establishment
+
+#### Connection Termination
 
 [Video: TCP Handshakes Explained](https://www.youtube.com/watch?v=xMtP5ZB3wSk)
 
