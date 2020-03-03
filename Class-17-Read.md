@@ -58,6 +58,15 @@ Byte 20: Options
 
 #### Connection Termination
 
+* FIN = finish segment
+
+1. Client sends FIN,
+2. Server sends ACK,
+3. Server sends FIN,
+3. Client responds with ACK
+
+Or the Client Server roles can be reversed
+
 [Video: TCP Handshakes Explained](https://www.youtube.com/watch?v=xMtP5ZB3wSk)
 
 [node-js-tcp-server-client-promisify](https://techbrij.com/node-js-tcp-server-client-promisify)
