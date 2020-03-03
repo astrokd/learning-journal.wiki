@@ -49,6 +49,12 @@ Byte 20: Options
 ```
 
 #### Connection Establishment
+* SYN = sequence number
+* ACK = acknowledgment number
+
+1. Client sends SYN packet,
+2. Server sends SYN-ACK,
+3. Client responds with ACK
 
 #### Connection Termination
 
