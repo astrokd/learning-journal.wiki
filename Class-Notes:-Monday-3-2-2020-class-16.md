@@ -56,3 +56,8 @@ how to mock fs
 
 11:44 testing of mock of files system
 
+11:01 TCP is bytes and HTTP uses TCP
+
+
+
+
