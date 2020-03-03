@@ -23,3 +23,16 @@ return newNode
 ```
 
 9:30 context switch 
+
+9:39
+
+fizzbuzztree helper
+
+
+try not to right a function inside another function
+
+9:42 when to be recursive and when not to be recursive
+
+base case and induction
+
+Dynamic programming use space to trade off time
