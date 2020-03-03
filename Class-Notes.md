@@ -1,2 +1,2 @@
 - [Class 16 3/2 Monday](https://github.com/astrokd/learning-journal/wiki/Class-Notes:-Monday-3-2-2020-class-16)
-- [Class 17 3/3 Tuesday](https://github.com/astrokd/learning-journal/wiki/Class-Notes:-Monday-3-3-2020-class-17)
+- [Class 17 3/3 Tuesday](https://github.com/astrokd/learning-journal/wiki/Class-Notes:-Tuesday-3-3-2020-class-17)
