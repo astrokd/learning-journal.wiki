@@ -36,3 +36,9 @@ try not to right a function inside another function
 base case and induction
 
 Dynamic programming use space to trade off time
+
+10:06 
+10:10 it is possible to call code somewhere else without knowing what the methods
+buffer is just a sequence of bytes
+trim removes white space
+10:17 linefeed
