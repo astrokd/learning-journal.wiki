@@ -50,3 +50,6 @@ trim removes white space
 10:40 testing for files
 
 10:48 live test with node app.js
+
+make app to server then a client
+client will connect tp the sever
