@@ -23,13 +23,13 @@
     - [developer.mozilla.org/.../Global_Objects/Array/forEach](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
   * reduce
   * push
-  * pop
-  * shift
+  * pop 
+    - removes the last element from an array and returns that element. This method changes the length of the array.
+    - 
+  * shift - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
     - removes the first element from an array and returns that removed element. This method changes the length of the array.
-    - [MDN.../Global_Objects/Array/shift](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
-  * unshift
+  * unshift - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/unshift)
     - adds one or more elements to the beginning of an array and returns the new length of the array.
-    - [MDN.../Array/unshift](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/unshift)
   * map
   * filter
   * splice
