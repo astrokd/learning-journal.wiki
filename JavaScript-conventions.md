@@ -27,7 +27,8 @@
   * shift
     - removes
   * unshift
-    - addes
+    - adds one or more elements to the beginning of an array and returns the new length of the array.
+    - [MDN.../Array/unshift](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/unshift)
   * map
   * filter
   * splice
