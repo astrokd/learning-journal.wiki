@@ -19,9 +19,8 @@
     - `arr.forEach(callback(currentValue [, index [, array]])[, thisArg])`
   * reduce
   * push
-  * pop 
+  * pop - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop)
     - removes the last element from an array and returns that element. This method changes the length of the array.
-    - 
   * shift - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
     - removes the first element from an array and returns that removed element. This method changes the length of the array.
   * unshift - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/unshift)
@@ -38,7 +37,6 @@
   - match
   - replace
 
-- Classes
-  - [MDN Classes reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+- Classes - [MDN Classes reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
   - `class ClassName { constructor(value) {this.value = value}`
 
