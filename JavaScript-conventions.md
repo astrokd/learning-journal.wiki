@@ -10,7 +10,6 @@
     - `const f = function(a) {console.log(a + 2);};`
   - Declare - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)
     - `function g(a, b) {return a * b * 3.5;}`
-    - [developer.mozilla.org/.../function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)
   - Arrow - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
     - `let h = a => a % 3;`
 - Array methods
