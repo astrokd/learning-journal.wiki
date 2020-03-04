@@ -6,10 +6,9 @@
 - Conditional Operators . [MDN Reference/Operators/Conditional_Operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
 
 - Functions
-  - Definitions
+  - Definitions - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function)
     - `const f = function(a) {console.log(a + 2);};`
-    - [developer.mozilla.org/.../Operators/function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function)
-  - Declare
+  - Declare - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)
     - `function g(a, b) {return a * b * 3.5;}`
     - [developer.mozilla.org/.../function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)
   - Arrow - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
