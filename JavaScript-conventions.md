@@ -12,15 +12,11 @@
   - Declare
     - `function g(a, b) {return a * b * 3.5;}`
     - [developer.mozilla.org/.../function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)
-  - Arrow
+  - Arrow - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
     - `let h = a => a % 3;`
-    - [developer.mozilla.org/.../Functions/Arrow_functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
-
-
 - Array methods
-  * foreach
+  * foreach - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
     - `arr.forEach(callback(currentValue [, index [, array]])[, thisArg])`
-    - [developer.mozilla.org/.../Global_Objects/Array/forEach](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
   * reduce
   * push
   * pop 
