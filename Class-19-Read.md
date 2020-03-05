@@ -4,5 +4,5 @@
 ### Message Queues
 
 
-
+- [socket.io/docs/rooms-and-namespaces/](https://socket.io/docs/rooms-and-namespaces/)
 - [socket.io emit-cheatsheet](https://socket.io/docs/emit-cheatsheet/)
