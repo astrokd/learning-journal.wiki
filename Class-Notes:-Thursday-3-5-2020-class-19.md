@@ -7,3 +7,10 @@ warmup is convert numbers to english
 11:28 Message Queues
 going to use AWS queue server
 
+11:13 express server setup
+```
+const express = require('express')
+const app = express()
+app.use(express.json())
+```
+
