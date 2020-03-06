@@ -1,7 +1,7 @@
 - [2-14-2020 - From Candidate to Employee; Robert Half Technology - Artem](https://github.com/astrokd/learning-journal/wiki/CodeFellow-Partner-Power-Hour-2-14-2020)
 - [2-21-2020 Code Reviews - What it's Like and Why Am I Drowning? - Nicholas Paro](https://github.com/astrokd/learning-journal/wiki/Partner-Power-Hour---2_21_2020---Code-Reviews---Nicholas-Paro)
 - [2-28-2020 Overcoming-Self-Sabotaging-Habits Micha Goebig](https://github.com/astrokd/learning-journal/wiki/Partner-Power-Hour-2_28_2020-Micha-Goebig-Overcoming-Self-Sabotaging-Habits)
-- [3-6-2020]()
+- [3-6-2020 Troubleshooting - Ray Ruazol - Troubleshooting](https://github.com/astrokd/learning-journal/wiki/Partner-Power-Hour-3_6_2020-Ray-Ruazol---Troubleshooting)
 - [3-13-2020]()
 - [3-20-2020]()
 - [3-27-2020]()
