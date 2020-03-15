@@ -3,7 +3,7 @@
 
 React is a Component-based UI system, with it you can build your apps UI.
 
-- [react hello world](https://reactjs.org/docs/hello-world.html)
+### [react hello world](https://reactjs.org/docs/hello-world.html)
 
 Basic Hello World, Javascript
 ```javascript
@@ -18,7 +18,7 @@ Basic Hello World, HTML
 ```
 [CodePen hello world](https://codepen.io/astrokd/pen/KKpRzQz)
 
-- [Introducing JSX](https://reactjs.org/docs/introducing-jsx.html)
+### [Introducing JSX](https://reactjs.org/docs/introducing-jsx.html)
 
 JSX is a syntax extension of JavaScript
 ```javascript
@@ -36,3 +36,22 @@ ReactDOM.render(
   document.getElementById('root')
 );
 ```
+
+### [Rendering Elements](https://reactjs.org/docs/rendering-elements.html)
+
+### [SASS](https://sass-lang.com/)
+
+a CSS extension language
+
+- [sassmeister.com](https://www.sassmeister.com/)
+- [Sass cheatsheet](https://devhints.io/sass)
+
+Sass CSS variable
+```css
+$red: #833;
+body {
+  color: $red;
+}
+```
+- [React Cheatsheet](https://devhints.io/react)
+- [Another React Cheatsheet](https://reactcheatsheet.com/)
