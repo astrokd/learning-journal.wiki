@@ -24,7 +24,8 @@
   * unshift - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/unshift)
     - adds one or more elements to the beginning of an array and returns the new length of the array.
   * map
-  * filter
+  * filter - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
+    - returns an array with all the elements that passed the provided function
   * splice
   * includes
   * join
