@@ -25,6 +25,8 @@
 - [Read 27](https://github.com/astrokd/learning-journal/wiki/Class-27-Read) : React Testing and Deployment
 - [Read 28](https://github.com/astrokd/learning-journal/wiki/Class-28-Read) : Props and State
 - [Read 29](https://github.com/astrokd/learning-journal/wiki/Class-29-Read) : Component Composition
-- [Read: Hash Tables](https://github.com/astrokd/learning-journal/wiki/Hash Tables) : Hash Tables
+- [Read: Hash Tables](https://github.com/astrokd/learning-journal/wiki/Hash-Tables) : Hash Tables
 - [Read 31](https://github.com/astrokd/learning-journal/wiki/Class-31-Read) : Hooks API
 - [Read 32](https://github.com/astrokd/learning-journal/wiki/Class-32-Read) : Custom Hooks: Sockets and Fetch
+- [Read 33](https://github.com/astrokd/learning-journal/wiki/Class-33-Read) : Context API
+- [Read 34](https://github.com/astrokd/learning-journal/wiki/Class-34-Read) : `<Login />` and `<Auth />`
