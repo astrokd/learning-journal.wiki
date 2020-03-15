@@ -30,3 +30,8 @@
 - [Read 32](https://github.com/astrokd/learning-journal/wiki/Class-32-Read) : Custom Hooks: Sockets and Fetch
 - [Read 33](https://github.com/astrokd/learning-journal/wiki/Class-33-Read) : Context API
 - [Read 34](https://github.com/astrokd/learning-journal/wiki/Class-34-Read) : `<Login />` and `<Auth />`
+- [Read Graphs](https://github.com/astrokd/learning-journal/wiki/Graphs) : Implementation: Graphs
+- [Read 36](https://github.com/astrokd/learning-journal/wiki/Class-36-Read) : Application State
+- [Read 37](https://github.com/astrokd/learning-journal/wiki/Class-37-Read) : Dynamic Forms
+- [Read 38](https://github.com/astrokd/learning-journal/wiki/Class-38-Read) : Remote APIs
+- [Read 39](https://github.com/astrokd/learning-journal/wiki/Class-39-Read) : Combined Reducers, Drag and Drop
