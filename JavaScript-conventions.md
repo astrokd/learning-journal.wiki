@@ -37,4 +37,8 @@
 
 - Classes - [MDN Classes reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
   - `class ClassName { constructor(value) {this.value = value}`
+- Promises
+  - Promises - [MDN Promises reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
+    - As the `Promise.prototype.then()` and `Promise.prototype.catch()` methods return promises, they can be chained.
+  - Using Promises - [MDN Using Promises Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises)
 
