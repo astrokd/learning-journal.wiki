@@ -35,3 +35,8 @@
 - [Read 37](https://github.com/astrokd/learning-journal/wiki/Class-37-Read) : Dynamic Forms
 - [Read 38](https://github.com/astrokd/learning-journal/wiki/Class-38-Read) : Remote APIs
 - [Read 39](https://github.com/astrokd/learning-journal/wiki/Class-39-Read) : Combined Reducers, Drag and Drop
+- [Read 41](https://github.com/astrokd/learning-journal/wiki/Class-41-Read) : React Native
+- [Read 42](https://github.com/astrokd/learning-journal/wiki/Class-42-Read) : React Native - Advanced
+- [Read 43](https://github.com/astrokd/learning-journal/wiki/Class-43-Read) : Gatsby and Next
+- [Read 44](https://github.com/astrokd/learning-journal/wiki/Class-44-Read) : Javascript Frameworks
+- [Read 45](https://github.com/astrokd/learning-journal/wiki/Class-45-Read) : Final Projects
