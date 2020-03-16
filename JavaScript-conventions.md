@@ -23,7 +23,8 @@
     - removes the first element from an array and returns that removed element. This method changes the length of the array.
   * unshift - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/unshift)
     - adds one or more elements to the beginning of an array and returns the new length of the array.
-  * map
+  * map - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
+    - returns a new array with the results of a provided function on every element of the calling array
   * filter - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
     - returns an array with all the elements that passed the provided function
   * splice
