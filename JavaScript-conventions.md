@@ -4,7 +4,7 @@
 - Arithmetic Operators . [MDN /Operators/Arithmetic_Operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Arithmetic_Operators)
 - Comparison Operators . [MDN Reference/Operators/Comparison_Operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Comparison_Operators)
 - Conditional Operators . [MDN Reference/Operators/Conditional_Operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
-
+- Loops
 - Functions
   - Definitions - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function)
     - `const f = function(a) {console.log(a + 2);};`
