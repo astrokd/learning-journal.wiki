@@ -3,7 +3,11 @@
 
 ### React Testing
 
-Test Types: Snapshots, Render Testing, Shallow Testing, Mounting
+Test Types: 
+- Snapshots: A representation of the HTML
+- Render Testing: to make jQuery inspection
+- Shallow Testing: Renders components but not children
+- Mounting: Renders full component and children
 
 ### Deployment
 
