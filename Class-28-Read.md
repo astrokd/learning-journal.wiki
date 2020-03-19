@@ -13,4 +13,5 @@ Props in react JSX are properties passed to components, props can be data or fun
   - You can pass an object or a function to setState()
   - Pass a function when you can to update state multiple times
   - Do not depend on this.state immediately after calling setState() and make use of the updater function instead.
-
+- [https://reactjs.org/docs/components-and-props.html](https://reactjs.org/docs/components-and-props.html)
+  - All React components must act like pure functions with respect to their props.
