@@ -6,3 +6,15 @@ With `react-router` you can toggle the visibility of components
 
 To use Browser Router properly use the <Link> tag instead of the <a>.
 
+
+- [react basics recap](https://www.freecodecamp.org/news/these-are-the-concepts-you-should-know-in-react-js-after-you-learn-the-basics-ee1d2f4b8030/)
+  - The Component Lifecycle
+    - Mounting
+    - Updating
+    - Unmounting
+    - Other Lifecycle Methods
+  - Higher-Order Components
+  - React State and setState()
+  - React Context
+  - Stay up to date with React
+
