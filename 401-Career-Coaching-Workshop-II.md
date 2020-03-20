@@ -6,8 +6,8 @@
   - C:
 - Targeted job search?
   - A: Cover Letters for target jobs should have at least 3 bulleted skills that I have that the job post requires. 
-  - B: 
-  - C:
+  - B: The Resume is the Key for going from job application to phone screen.
+  - C: Smart companies hire fast learners.
 - Networking?
   - A: 85% of jobs are found by networking according to a recent LinkedIn survey. 
   - B: 
