@@ -2,7 +2,7 @@
 
 - Offer and Negotiations?
   - A: When asked what you are looking for compensation wise it is best to say: negotiable, market rate, or to be determined.
-  - B: [levels.fyi](levels.fyi) is a job salary guide to help you figure out what the market rate is in the industry.
+  - B: [levels.fyi](https://www.levels.fyi/) is a job salary guide to help you figure out what the market rate is in the industry.
   - C: The base salary is the most important part of the salary negotiation.
 - Targeted job search?
   - A: Cover Letters for target jobs should have at least 3 bulleted skills that I have that the job post requires. 
