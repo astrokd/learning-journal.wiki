@@ -15,6 +15,11 @@
   - **Bucket Size**
     - Hashtables with few buckets will be dense and have many collisions.
     - Hashtables with many buckets will be sparse and have a lot of empty space.
+  - **Internal Methods**
+    - Add()
+    - Find()
+    - Contains()
+    - GetHash()
 - Watch [what is a hash table?](https://www.youtube.com/watch?v=MfhjkfocRR0)
 - Read [basics of hash tables](https://www.hackerearth.com/practice/data-structures/hash-tables/basics-of-hash-tables/tutorial/)
 - Skim [hash table wiki](https://en.wikipedia.org/wiki/Hash_table)
