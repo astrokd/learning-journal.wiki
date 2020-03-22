@@ -2,7 +2,7 @@
 
 - React Conf 2019
 - Brittany Feenstra, Frontend Engineer at Formidable, Dev boot camp grad and BA in sociology.
-- Accessibility issues were the topic of the talk, but it appeared to be mostly about writing for screen readers.
+- Accessibility issues were the topic of the talk, but it appeared to be mostly about writing for screen readers and visual impairment.
 - Share 1 or 2 ways the speaker’s information will change your approach to your career transition.
   - Use HTML semantics to help make html easier to read.
     - header tag for header info
