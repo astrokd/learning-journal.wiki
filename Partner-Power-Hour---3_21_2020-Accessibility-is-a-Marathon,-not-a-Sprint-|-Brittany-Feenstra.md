@@ -1,1 +1,23 @@
-#[Youtube: Accessibility Is a Marathon, Not a Sprint | Brittany Feenstra](https://www.youtube.com/watch?v=ONSD-t4gBb8)
+### [Youtube: Accessibility Is a Marathon, Not a Sprint | Brittany Feenstra](https://www.youtube.com/watch?v=ONSD-t4gBb8)
+
+- React Conf 2019
+- Brittany Feenstra, Frontend Engineer at Formidable, Dev boot camp grad and BA in sociology.
+- Accessibility issues were the topic of the talk, but it appeared to be mostly about writing for screen readers.
+- Share 1 or 2 ways the speaker’s information will change your approach to your career transition.
+  - Use HTML semantics to help make html easier to read.
+    - header tag for header info
+    - aside tag for nav type info
+    - main tag for main part of page
+    - footer tag for page footer info
+  - Use Buttons when you want a button
+  - Aria 101, state and properties, for when you need to tell the screen reader what it means.
+- Tools  
+  - use Axe to help improve a11y
+  - use tools to check blur or color blindness
+- There are 4 types of disabilities that accessibility needs to design for:
+    - Visual
+    - Auditory
+    - Motor
+    - Cognitive
+  - These disabilities account for 26% of US population
+- The acronym 'a11y' stands for accessibility.
