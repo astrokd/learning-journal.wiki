@@ -7,3 +7,23 @@
   - How it works
     - The functions name is camel-cased the `statevariable` with `set` in front: ie `setClicks`.
     - The setter function can be called to set the state variables value: ie `setClicks(4)`.
+
+```js
+import React from 'react';
+ import { useState } from 'react';
+
+ function Counter() {
+   const [clicks, setClicks] = useState(0);
+
+   return (
+     <div>
+       <h2>Button has been clicked {clicks} time(s)</h2>
+       <button type="button" onClick={() => setClicks(clicks + 1)}>
+         Update Count
+       </button>
+     </div>
+   );
+ }
+
+ export default Counter;
+```
