@@ -5,5 +5,5 @@ Context provides a means to pass state down the component tree without having to
 - Context is when you want to share data that can be considered global for a tree to React.
 - Context is used when many components at different nested levels need data to be accessible.
 
--[context api](https://reactjs.org/docs/context.html)
--[awesome react context](https://github.com/diegohaz/awesome-react-context)
+- [context api](https://reactjs.org/docs/context.html)
+- [awesome react context](https://github.com/diegohaz/awesome-react-context)
