@@ -35,4 +35,8 @@
 
 ## Graph Representation
 
+- Adjacency Matrix
+  - represented by a 2-dimensional array
+    - Where each row and column represent a vertex/node of the data structure.
 
+![Adjacency-Matrix-example](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/AdjMatrix.PNG)
