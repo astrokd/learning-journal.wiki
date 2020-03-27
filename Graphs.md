@@ -17,4 +17,22 @@ A graph is a non-linear data structure
 - Directed Graphs (Digraph)
   - where every edge is directed
 
-## Complete vs
+## Complete vs Connected vs Disconnected
+
+- Complete Graphs
+  - All Nodes are connected to all other nodes
+- Connected Graphs
+  - Where all nodes hav at least one edge
+- Disconnected
+  - Where some nodes do not have edges
+
+## Acyclic vs Cyclic
+
+- Acyclic Graph
+  - A directed graph that when traversed you can not end up back at the node you started on.
+- Cyclic Graphs
+  - A cyclic graph is a graph that has cycles, you can end up where you started.
+
+## Graph Representation
+
+
