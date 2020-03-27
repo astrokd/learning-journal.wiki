@@ -24,7 +24,7 @@
 - Complete Graphs
   - All Nodes are connected to all other nodes
 - Connected Graphs
-  - Where all nodes hav at least one edge
+  - Where all nodes have at least one edge
 - Disconnected
   - Where some nodes do not have edges
 
@@ -41,14 +41,15 @@
   - represented by a 2-dimensional array
     - Where each row and column represent a vertex/node of the data structure.
     - A **sparse** graph is when there are few connections
-    - A **dense** graph is when there are many connctions
+    - A **dense** graph is when there are many connections
 
 ![Adjacency-Matrix-example](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/AdjMatrix.PNG)
 
 - Adjacency List
   - Most common representation, 
-  - a collection of linked lists or array that lists all other connected vertex.
+  - a collection of linked lists or array that lists all other connected vertexes.
 
 ![Adjacency-List-example](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/AdjList.PNG)
 
 ## Weighted Graphs
+
