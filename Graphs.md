@@ -53,3 +53,15 @@
 
 ## Weighted Graphs
 
+## Traversals
+
+- Breadth First
+- Depth First
+
+## Real World Uses of Graphs
+
+- GPS and Mapping
+- Driving Directions
+- Social Networks
+- Airline Traffic
+- Netflix uses graphs for suggestions of products
