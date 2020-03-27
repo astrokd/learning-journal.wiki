@@ -1,6 +1,8 @@
 # Graphs
 [codefellows.github.io graphs](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/graphs.html)
 
+[Graph-example](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/UndirectedGraph.PNG)
+
 **A graph is a non-linear data structure**
 
 - Terminology
@@ -31,7 +33,7 @@
 - Acyclic Graph
   - A directed graph that when traversed you can not end up back at the node you started on.
 - Cyclic Graphs
-  - A cyclic graph is a graph that has cycles, you can end up where you started.
+  - The cyclic graph is a graph that has cycles, you can end up where you started.
 
 ## Graph Representation
 
@@ -48,3 +50,5 @@
   - a collection of linked lists or array that lists all other connected vertex.
 
 ![Adjacency-List-example](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/AdjList.PNG)
+
+## Weighted Graphs
