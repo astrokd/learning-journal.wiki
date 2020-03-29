@@ -22,5 +22,7 @@
 ```
 
 - Merge Sort
+  - [wikipedia Merge_sort](https://en.wikipedia.org/wiki/Merge_sort)
 
 - Quick Sort
+  - [wikipedia Quicksort](https://en.wikipedia.org/wiki/Quicksort)
