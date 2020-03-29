@@ -12,7 +12,7 @@
     - Time worst O(n^2) : best O(n)
     - Space O(1)
   - **Psuedo Code**
-  ```
+```
     InsertionSort(int[] arr)
   
       FOR i = 1 to arr.length
@@ -25,12 +25,15 @@
           j <-- j - 1
         
         arr[j + 1] <-- temp
-  ```
+```
 
 - Merge Sort
   - [wikipedia Merge_sort](https://en.wikipedia.org/wiki/Merge_sort)
-
-  ```
+  - Big O Complexity
+    - Time O(n log(n))
+    - Space O(n)
+  -Psuedo Code
+```
 ALGORITHM Mergesort(arr)
     DECLARE n <-- arr.length
            
@@ -64,14 +67,14 @@ ALGORITHM Merge(left, right, arr)
        set remaining entries in arr to remaining values in right
     else
        set remaining entries in arr to remaining values in left
-  ```
-  - Big O Complexity
-    - Time O(n log(n))
-    - Space O(n)
+```
 
 - Quick Sort
   - [wikipedia Quicksort](https://en.wikipedia.org/wiki/Quicksort)
-
+  - Big O Complexity
+    - Time worst O(n^2) : best O(n log(n))
+    - Space O(n)
+  - Psuedo Code
   ```
 ALGORITHM QuickSort(arr, left, right)
     if left < right
@@ -104,6 +107,3 @@ ALGORITHM Swap(arr, i, low)
     arr[i] <-- arr[low]
     arr[low] <-- temp
   ```
-  - Big O Complexity
-    - Time worst O(n^2) : best O(n log(n))
-    - Space O(n)
