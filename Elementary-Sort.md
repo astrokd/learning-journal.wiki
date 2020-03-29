@@ -6,7 +6,7 @@
   - Big O Complexity
     - Time O(n^2)
     - Space O(1)
-- Insertion Sort
+### Insertion Sort
   - [wikipedia Insertion_sort](https://en.wikipedia.org/wiki/Insertion_sort)
   - Big O Complexity
     - Time worst O(n^2) : best O(n)
@@ -27,7 +27,7 @@
         arr[j + 1] <-- temp
 ```
 
-- Merge Sort
+### Merge Sort
   - [wikipedia Merge_sort](https://en.wikipedia.org/wiki/Merge_sort)
   - Big O Complexity
     - Time O(n log(n))
@@ -69,7 +69,7 @@ ALGORITHM Merge(left, right, arr)
        set remaining entries in arr to remaining values in left
 ```
 
-- Quick Sort
+### Quick Sort
   - [wikipedia Quicksort](https://en.wikipedia.org/wiki/Quicksort)
   - Big O Complexity
     - Time worst O(n^2) : best O(n log(n))
