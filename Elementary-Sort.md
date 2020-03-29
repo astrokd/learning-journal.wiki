@@ -4,8 +4,8 @@
 - Selection Sort
   - [codefellows Seletion sort BLOG](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-26/solutions/BLOG)
 - Insertion Sort
-
-**Psuedo Code**
+  - [wikipedia Insertion_sort](https://en.wikipedia.org/wiki/Insertion_sort)
+  - **Psuedo Code**
 ```
   InsertionSort(int[] arr)
   
