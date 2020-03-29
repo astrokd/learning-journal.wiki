@@ -3,6 +3,9 @@
 
 - Selection Sort
   - [codefellows Seletion sort BLOG](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-26/solutions/BLOG)
+  - Big O Complexity
+    - Time O(n^2)
+    - Space O(1)
 - Insertion Sort
   - [wikipedia Insertion_sort](https://en.wikipedia.org/wiki/Insertion_sort)
   - **Psuedo Code**
@@ -20,7 +23,9 @@
         
       arr[j + 1] <-- temp
 ```
-
+  - Big O Complexity
+    - Time worst O(n^2) : best O(n)
+    - Space O(1)
 - Merge Sort
   - [wikipedia Merge_sort](https://en.wikipedia.org/wiki/Merge_sort)
 
@@ -59,6 +64,9 @@ ALGORITHM Merge(left, right, arr)
     else
        set remaining entries in arr to remaining values in left
 ```
+  - Big O Complexity
+    - Time O(n log(n))
+    - Space O(n)
 
 - Quick Sort
   - [wikipedia Quicksort](https://en.wikipedia.org/wiki/Quicksort)
@@ -95,3 +103,6 @@ ALGORITHM Swap(arr, i, low)
     arr[i] <-- arr[low]
     arr[low] <-- temp
 ```
+  - Big O Complexity
+    - Time worst O(n^2) : best O(n log(n))
+    - Space O(n)
