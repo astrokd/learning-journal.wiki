@@ -75,7 +75,7 @@ ALGORITHM Merge(left, right, arr)
     - Time worst O(n^2) : best O(n log(n))
     - Space O(n)
   - **Psuedo Code**
-  ```
+```
 ALGORITHM QuickSort(arr, left, right)
     if left < right
         // Partition the array by setting the position of the pivot value 
@@ -106,4 +106,4 @@ ALGORITHM Swap(arr, i, low)
     temp <-- arr[i]
     arr[i] <-- arr[low]
     arr[low] <-- temp
-  ```
+```
