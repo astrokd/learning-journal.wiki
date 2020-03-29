@@ -8,28 +8,29 @@
     - Space O(1)
 - Insertion Sort
   - [wikipedia Insertion_sort](https://en.wikipedia.org/wiki/Insertion_sort)
-  - **Psuedo Code**
-```
-  InsertionSort(int[] arr)
-  
-    FOR i = 1 to arr.length
-    
-      int j <-- i - 1
-      int temp <-- arr[i]
-      
-      WHILE j >= 0 AND temp < arr[j]
-        arr[j + 1] <-- arr[j]
-        j <-- j - 1
-        
-      arr[j + 1] <-- temp
-```
   - Big O Complexity
     - Time worst O(n^2) : best O(n)
     - Space O(1)
+  - **Psuedo Code**
+  ```
+    InsertionSort(int[] arr)
+  
+      FOR i = 1 to arr.length
+    
+        int j <-- i - 1
+        int temp <-- arr[i]
+      
+        WHILE j >= 0 AND temp < arr[j]
+          arr[j + 1] <-- arr[j]
+          j <-- j - 1
+        
+        arr[j + 1] <-- temp
+  ```
+
 - Merge Sort
   - [wikipedia Merge_sort](https://en.wikipedia.org/wiki/Merge_sort)
 
-```
+  ```
 ALGORITHM Mergesort(arr)
     DECLARE n <-- arr.length
            
@@ -63,7 +64,7 @@ ALGORITHM Merge(left, right, arr)
        set remaining entries in arr to remaining values in right
     else
        set remaining entries in arr to remaining values in left
-```
+  ```
   - Big O Complexity
     - Time O(n log(n))
     - Space O(n)
@@ -71,7 +72,7 @@ ALGORITHM Merge(left, right, arr)
 - Quick Sort
   - [wikipedia Quicksort](https://en.wikipedia.org/wiki/Quicksort)
 
-```
+  ```
 ALGORITHM QuickSort(arr, left, right)
     if left < right
         // Partition the array by setting the position of the pivot value 
@@ -102,7 +103,7 @@ ALGORITHM Swap(arr, i, low)
     temp <-- arr[i]
     arr[i] <-- arr[low]
     arr[low] <-- temp
-```
+  ```
   - Big O Complexity
     - Time worst O(n^2) : best O(n log(n))
     - Space O(n)
