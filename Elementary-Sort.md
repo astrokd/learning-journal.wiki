@@ -32,7 +32,7 @@
   - Big O Complexity
     - Time O(n log(n))
     - Space O(n)
-  -Psuedo Code
+  - **Psuedo Code**
 ```
 ALGORITHM Mergesort(arr)
     DECLARE n <-- arr.length
@@ -74,7 +74,7 @@ ALGORITHM Merge(left, right, arr)
   - Big O Complexity
     - Time worst O(n^2) : best O(n log(n))
     - Space O(n)
-  - Psuedo Code
+  - **Psuedo Code**
   ```
 ALGORITHM QuickSort(arr, left, right)
     if left < right
