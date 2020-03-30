@@ -78,6 +78,15 @@ ALGORITHM BreadthFirst(vertex)
 
 - Depth First
 
+The algorithm for a depth first traversal is as follows:
+
+ - Push the root node into the stack
+ - Start a while loop while the stack is not empty
+ - Peek at the top node in the stack
+ - If the top node has unvisited children, mark the top node as visited, and then Push any unvisited children back into the stack.
+ - If the top node does not have any unvisited children, Pop that node off the stack
+repeat until the stack is empty.
+
 ## Real World Uses of Graphs
 
 - GPS and Mapping
