@@ -42,6 +42,9 @@ import { connect } from 'react-redux';
   - [Dan Abramov Redux Tutorials](https://egghead.io/courses/getting-started-with-redux)
 - Bookmark/Skim
   - [worlds easiest guide to redux](https://medium.freecodecamp.org/understanding-redux-the-worlds-easiest-guide-to-beginning-redux-c695f45546f6)
+    - Redux is like a bank, the Redux Store is the bank vault and the state is the money kept safe in the store.
+    - The action is your intent when entering the bank, and what you intend to do is the actions type "withdraw money" for example
+    - The reducer is the cashier, you let the reducer know the action you want to have performed on your behalf.
   - testing with redux and enzyme
   - testing reducers
   - Redux Docs
