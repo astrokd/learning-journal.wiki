@@ -38,14 +38,14 @@ export default () => createStore(reducers);
 import { connect } from 'react-redux';
 ```
 
-Videos
-- [Dan Abramov Redux Tutorials](https://egghead.io/courses/getting-started-with-redux)
-Bookmark/Skim
-- [worlds easiest guide to redux](https://medium.freecodecamp.org/understanding-redux-the-worlds-easiest-guide-to-beginning-redux-c695f45546f6)
-testing with redux and enzyme
-testing reducers
-Redux Docs
-enzyme-redux npm module
-middleware tests with a mock store
+- Videos
+  - [Dan Abramov Redux Tutorials](https://egghead.io/courses/getting-started-with-redux)
+- Bookmark/Skim
+  - [worlds easiest guide to redux](https://medium.freecodecamp.org/understanding-redux-the-worlds-easiest-guide-to-beginning-redux-c695f45546f6)
+  - testing with redux and enzyme
+  - testing reducers
+  - Redux Docs
+  - enzyme-redux npm module
+  - middleware tests with a mock store
 
 [canvas Read Class 36](https://canvas.instructure.com/courses/1812007/discussion_topics/8373807)
