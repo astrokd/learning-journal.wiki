@@ -52,10 +52,30 @@
 ![Adjacency-List-example](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/AdjList.PNG)
 
 ## Weighted Graphs
+> A weighted graph is a graph with numbers assigned to its edges. These numbers are called weights.
 
 ## Traversals
 
 - Breadth First
+
+```
+ALGORITHM BreadthFirst(vertex)
+    DECLARE nodes <-- new List()
+    DECLARE breadth <-- new Queue()
+    breadth.Enqueue(vertex)
+
+    while (breadth is not empty)
+        DECLARE front <-- breadth.Dequeue()
+        nodes.Add(front)
+
+        for each child in front.Children
+            if(child is not visited)
+                child.Visited <-- true
+                breadth.Enqueue(child)   
+
+    return nodes;
+```
+
 - Depth First
 
 ## Real World Uses of Graphs
