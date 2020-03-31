@@ -26,4 +26,12 @@ const mapDispatchToProps = (dispatch, getState) => ({
 });
 ```
 
-Each reducer manages only one part of the state.
+Each **reducer** manages only one part of the state.
+
+Each reducer has it's own actions and creators
+
+- Videos
+  - [Multiple Reducers Example](https://www.youtube.com/watch?v=gBER4Or86hE)
+- Bookmark/Skim
+  - [Redux Docs: Using Combined Reducers](https://redux.js.org/recipes/structuring-reducers/using-combinereducers/)
+  - [Redux Docs: Combined Reducer Syntax](https://redux.js.org/api/combinereducers/)
