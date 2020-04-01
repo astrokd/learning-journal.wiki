@@ -29,5 +29,19 @@ const getAction = payload => {
   };
 };
 ```
+**Thunk** is special redux middleware which inspects dispatched actions and either lets it through or processes the function then dispatches it.
 
+Thunk middleware
+```js
+export default store => next => action =>
+  typeof action === 'function'
+    ? action(store.dispatch, store.getState)
+    : next(action);
+```
+
+- Bookmark/Skim
+  - [async actions](https://redux.js.org/advanced/asyncactions)
+  - [thunk middleware](https://github.com/reduxjs/redux-thunk)
+  - [redux thunk](https://alligator.io/redux/redux-thunk/)
+  - [suspense](https://blog.logrocket.com/async-rendering-in-react-with-suspense-5d0eaac886c8) (alpha/beta)
 
