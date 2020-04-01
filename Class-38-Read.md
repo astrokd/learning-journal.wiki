@@ -39,6 +39,8 @@ export default store => next => action =>
     : next(action);
 ```
 
+
+
 - Bookmark/Skim
   - [async actions](https://redux.js.org/advanced/asyncactions)
   - [thunk middleware](https://github.com/reduxjs/redux-thunk)
