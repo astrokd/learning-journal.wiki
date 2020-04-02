@@ -22,3 +22,4 @@ import rootReducer from "./reducers";
 +});
 ```
 
+- [redux-toolkit tutorials](https://redux-toolkit.js.org/tutorials/intermediate-tutorial)
