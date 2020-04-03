@@ -1,0 +1,21 @@
+Dispatches from a Basement
+
+- Working Remotely
+  - See if you can do it, it a good idea to test drive the work style.
+  - Pros
+    - Can be high productivity because your focus can be maintained
+    - Can be done anywhere with an internet connection
+    - can get into a great flow
+  - Cons
+    - Technical Difficulties, you might need to update internet
+    - Interruptions from others in your house
+    - Distractions
+    - Isolation
+  - Take Charge
+    - Balance (work-life balance, sometimes it is too hard to turn off), Saying No (learn to say it).
+    - Tired (you can get tired working remotely) sleep more and exercise more
+    - Eye Contact (eye contact over remote is difficult), for remote camera and audio, is important.
+  - Friends
+  - Anxiety (difficult to be productive) Share it with others
+  - The Nice Spectrum (neutral to nice) there is nothing else, crank up the nice, sarcastic joke will be taken wrong
+  - Introvert and Extrovert, opposites, when recharges around people the other is the opposite.
