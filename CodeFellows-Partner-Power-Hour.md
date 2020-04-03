@@ -4,7 +4,7 @@
 - [3-6-2020 - Troubleshooting - Ray Ruazol - Troubleshooting](https://github.com/astrokd/learning-journal/wiki/Partner-Power-Hour-3_6_2020-Ray-Ruazol---Troubleshooting)
 - [3-21-2020 - Accessibility - Brittany Feenstra](https://github.com/astrokd/learning-journal/wiki/Partner-Power-Hour---3_21_2020-Accessibility-is-a-Marathon,-not-a-Sprint-%7C-Brittany-Feenstra)
 - [3-30-2020 - What the heck is an event loop - Philip Roberts](https://github.com/astrokd/learning-journal/wiki/Partner-Power-Hour-3_30_2020-What-the-heck-is-an-event-loop-anyway-%7C-Philip-Roberts)
-- [3-27-2020]()
+- [4-3-2020 - Remote Working]()
 - [4-3-2020]()
 - [4-10-2020]()
 - [4-17-2020]()
