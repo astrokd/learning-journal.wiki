@@ -12,7 +12,7 @@
    - Anyone can test android with an ADB from android Studio IDE
 
 Bookmarks
-* getting started with react native
+* [getting started with react native](https://reactnative.dev/docs/getting-started)
 * [react native basics](https://facebook.github.io/react-native/docs/tutorial) (Tutorial)
 * react native
 * expo
