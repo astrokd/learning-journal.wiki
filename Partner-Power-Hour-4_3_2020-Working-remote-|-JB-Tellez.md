@@ -17,5 +17,5 @@ Dispatches from a Basement
     - Eye Contact (eye contact over remote is difficult), for remote camera and audio, is important.
   - Friends
   - Anxiety (difficult to be productive) Share it with others
-  - The Nice Spectrum (neutral to nice) there is nothing else, crank up the nice, sarcastic joke will be taken wrong
+  - The Nice Spectrum (neutral to nice) there is nothing else, crank up the nice, sarcasm and jokes will be taken wrong.
   - Introvert and Extrovert, opposites, when recharges around people the other is the opposite.
