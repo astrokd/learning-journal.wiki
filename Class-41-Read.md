@@ -33,7 +33,7 @@ function HelloWorldApp() {
 }
 export default HelloWorldApp;
 ```
-* react native
+* [react native](https://reactnative.dev/)
 * expo
 * expo snack
 * ejecting
