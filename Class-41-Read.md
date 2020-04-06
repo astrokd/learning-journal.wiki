@@ -34,8 +34,8 @@ function HelloWorldApp() {
 export default HelloWorldApp;
 ```
 * [react native](https://reactnative.dev/)
-* expo
-* expo snack
-* ejecting
+* [expo](https://expo.io/)
+* [expo snack](https://snack.expo.io/)
+* [ejecting](https://docs.expo.io/versions/latest/expokit/eject/)(ExpoKit is deprecated)
 
 - [Canvas Class 41 read](https://canvas.instructure.com/courses/1812007/discussion_topics/8373802)
