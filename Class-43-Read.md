@@ -7,17 +7,16 @@
 - top 10 php frameworks
 
 Additional Resources
-Videos
-Bookmark/Skim
-Gatsby and next.js resources
-- Learn Next.js
-- Gatsby Tutorial
-- Next.js Docs
-- Gatsby.js Docs
-Other Frameworks
-- AngularJS
-- Angular
-- vue
+
+- Gatsby and next.js resources
+  - Learn Next.js
+  - Gatsby Tutorial
+  - Next.js Docs
+  - Gatsby.js Docs
+- Other Frameworks
+  - AngularJS
+  - Angular
+  - vue
 
 - backbone
 - ember
