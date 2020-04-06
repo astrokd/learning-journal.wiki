@@ -14,7 +14,28 @@
 Bookmarks
 * [getting started with react native](https://reactnative.dev/docs/getting-started)
 * [react native basics](https://facebook.github.io/react-native/docs/tutorial) (Tutorial)
+  - Standard Hello World in React native:
+```JS
+import React from 'react';
+import { Text, View } from 'react-native';
+
+function HelloWorldApp() {
+  return (
+    <View
+      style={{
+        flex: 1,
+        justifyContent: "center",
+        alignItems: "center"
+      }}>
+      <Text>Hello, world!</Text>
+    </View>
+  )
+}
+export default HelloWorldApp;
+```
 * react native
 * expo
 * expo snack
 * ejecting
+
+- [Canvas Class 41 read](https://canvas.instructure.com/courses/1812007/discussion_topics/8373802)
