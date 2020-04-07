@@ -9,9 +9,10 @@
     - [MDN for statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for)
     - `for ([initialization] ; [condition] ; [final-expression]) {statement}`
   - While
-  - Do While
     - [MDN while statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/while)
     - `while (condition) statement`
+  - Do While
+
   
 - Functions
   - Definitions - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function)
