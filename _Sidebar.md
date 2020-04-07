@@ -6,3 +6,4 @@
 * [Partner Power Hour](https://github.com/astrokd/learning-journal/wiki/CodeFellows-Partner-Power-Hour)
 * [JavaScript Conventions](https://github.com/astrokd/learning-journal/wiki/JavaScript-conventions)
 * [Class Notes](https://github.com/astrokd/learning-journal/wiki/Class-Notes)
+* [Data Structures](https://github.com/astrokd/learning-journal/wiki/Data-Structures)
