@@ -15,8 +15,10 @@
 - Array methods
   * foreach - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
     - `arr.forEach(callback(currentValue [, index [, array]])[, thisArg])`
-  * reduce
-  * push
+  * reduce - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce)
+    - run reducer function on each element of the array
+  * push - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
+    - Add one more element to end of the array and return new length of array
   * pop - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop)
     - removes the last element from an array and returns that element. This method changes the length of the array.
   * shift - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
@@ -27,7 +29,8 @@
     - returns a new array with the results of a provided function on every element of the calling array
   * filter - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
     - returns an array with all the elements that passed the provided function
-  * splice
+  * splice - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
+    - Change contents of array by removing, or replacing elements and/or adding
   * includes
   * join
   * split
