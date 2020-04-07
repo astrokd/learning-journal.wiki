@@ -5,6 +5,14 @@
 - Comparison Operators . [MDN Reference/Operators/Comparison_Operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Comparison_Operators)
 - Conditional Operators . [MDN Reference/Operators/Conditional_Operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
 - Loops
+  - For
+    - [MDN for statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for)
+    - `for ([initialization] ; [condition] ; [final-expression]) {statement}`
+  - While
+  - Do While
+    - [MDN while statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/while)
+    - `while (condition) statement`
+  
 - Functions
   - Definitions - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function)
     - `const f = function(a) {console.log(a + 2);};`
