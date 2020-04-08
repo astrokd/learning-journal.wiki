@@ -6,7 +6,9 @@
 
 - [Gatsby vs Next](https://blog.jakoblind.no/gatsby-vs-next/)
 
-- top 10 javascript frameworks
+- [top 10 javascript frameworks](https://geekflare.com/best-javascript-frameworks/)
+  - AngularJS
+
 - top 10 php frameworks
 
 Additional Resources
