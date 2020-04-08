@@ -4,7 +4,7 @@
 
 > CRA is easy. Next.js seems to be a superset of all. Everything in CRA can also be done in Next.js for better performance and SEO. Everything in Next.js cannot be done in Gatsby. But if you’re building a blog or static website you should definitely try it out. It offers a great developer experience as well as tools and plugins.
 
-- Gatsby vs Next
+- [Gatsby vs Next](https://blog.jakoblind.no/gatsby-vs-next/)
 
 - top 10 javascript frameworks
 - top 10 php frameworks
