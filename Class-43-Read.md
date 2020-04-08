@@ -1,14 +1,8 @@
 # Gatsby, next.js, and other JS Frameworks
 
 - [CRA vs Gatsby vs Next](https://coffeencoding.com/cra-vs-next-js-vs-gatsby/)
-|                                                | React             | Next.js                                                   | Gatsby                              |
-|------------------------------------------------|-------------------|-----------------------------------------------------------|-------------------------------------|
-| Final HTML code generation                     | In the Client     | In the Server                                             | In the build process (CI/CD server) |
-| SEO                                            | Not good enough   | Pretty good                                               | Pretty good                         |
-| Supports any kind of websites                  | Yes               | Yes                                                       | Yes                                 |
-| Learning curve                                 | Normal            | React + few Next.js apis                                  | React+Graphql+few Gatsby apis       |
-| Output                                         | HTML+CSS+JS files | HTML + CSS + JS files + Node.js code to serve these files | HTML + CSS + JS files               |
-| Supports Netlify (or any static hosting sites) | Yes               | No(yes, if only using statis export)                      | Yes                                 |
+
+> CRA is easy. Next.js seems to be a superset of all. Everything in CRA can also be done in Next.js for better performance and SEO. Everything in Next.js cannot be done in Gatsby. But if you’re building a blog or static website you should definitely try it out. It offers a great developer experience as well as tools and plugins.
 
 - Gatsby vs Next
 
