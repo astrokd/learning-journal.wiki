@@ -1,5 +1,8 @@
 # OAuth
-[https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-12/DISCUSSION.md](https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-12/DISCUSSION.md)
+-[https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-12/DISCUSSION.md](https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-12/DISCUSSION.md)
+-[Class 12 OAuth lecture notes](https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-12/LECTURE_NOTES.md)
+
+
 
 ## OAUTH2.0
 
