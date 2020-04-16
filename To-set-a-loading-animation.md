@@ -6,7 +6,6 @@ In js
 ```JS
 handleLoading = stat => {
     this.setState({
-      results: `RESTy is waiting for response from REST api: ${this.state.apiurl}`,
       loading: stat,
     })
   }
