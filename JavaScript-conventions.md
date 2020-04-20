@@ -16,6 +16,8 @@
   
 - Functions
   - Definitions - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function)
+    - AKA function expression
+    - not hoisted
     - `const f = function(a) {console.log(a + 2);};`
   - Declare - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)
     - `function g(a, b) {return a * b * 3.5;}`
