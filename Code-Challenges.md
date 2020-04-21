@@ -1,4 +1,9 @@
 # Code Challenges
+
+## Standard White board layout
+![Whiteboard layout](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/assets/DataStructuresWhiteboard.PNG)
+
+## Questions for codefellows JS 401
 - [Design a system to track browser navigation history](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-41/interview-01.html)
 - [Identify anagrams](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-41/interview-02.html)
 - [Reverse a string, three different ways](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-42/interview-01.html)
