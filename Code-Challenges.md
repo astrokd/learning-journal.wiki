@@ -14,6 +14,8 @@
 - [Find the largest product possible of 3 integers from within a list](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-44/interview-02.html)
 - [Determine the most common word in a book](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-34/interview-01.html)
 - [Determine if a string is full of unique characters](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-34/interview-02.html)
+- [Sum of numbers in a binary tree](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-19/interview-01.html)
+- [Compare two trees](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-19/interview-02.html)
 - [Max stack. Write a method that returns the “biggest” element in a stack](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-14/interview-01.html)
 - [Eeney Meeney Miney Moe](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-14/interview-02.html)
 - [Reverse a Linked List](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-09/interview-01.html)
