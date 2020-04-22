@@ -2,6 +2,8 @@
 
 [Data Structures and Algorithms repo](https://github.com/astrokd/data-structures-and-algorithms/blob/master/README.md)
 
+[List of Code Challenges](https://github.com/astrokd/learning-journal/wiki/Code-Challenges)
+
 - Linked Lists
   - [Linked Lists Read](https://github.com/astrokd/learning-journal/wiki/Linked-List)
   - Nodes that point to the next node
