@@ -14,6 +14,7 @@
   - [answer code](https://github.com/astrokd/data-structures-and-algorithms/tree/master/practice/getRomanNumeral)
 - [Rotate a matrix](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-44/interview-01.html)
 - [Find the largest product possible of 3 integers from within a list](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-44/interview-02.html)
+  - [answer code](https://github.com/astrokd/data-structures-and-algorithms/tree/master/practice/highestProduct)
 - [Determine the most common word in a book](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-34/interview-01.html)
 - [Determine if a string is full of unique characters](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-34/interview-02.html)
 - [Sum of numbers in a binary tree](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-19/interview-01.html)
