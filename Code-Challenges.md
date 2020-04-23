@@ -22,6 +22,7 @@
 - [Compare two trees, return true is they have the same number of leafs](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-19/interview-02.html)
   - [answer code: compareLeafs](https://github.com/astrokd/data-structures-and-algorithms/tree/master/practice/compareLeafs)
 - [Max stack. Write a method that returns the “biggest” element in a stack](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-14/interview-01.html)
+  - [answer code: getMaxInStack](https://github.com/astrokd/data-structures-and-algorithms/tree/master/practice/getMaxInStack)
 - [Eeney Meeney Miney Moe](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-14/interview-02.html)
 - [Reverse a Linked List](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-09/interview-01.html)
 - [Validate whether or not a Linked List is palindrome](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-09/interview-02.html)
