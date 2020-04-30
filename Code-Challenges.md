@@ -30,4 +30,4 @@
 - [Validate whether or not a Linked List is palindrome](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-09/interview-02.html)
   - [answer code: checkPalindrome](https://github.com/astrokd/data-structures-and-algorithms/tree/master/practice/checkPalindrome)
 - [Given a matrix, find the sum of each row](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-04/interview-01.html)
--[Generate the nth Fibonacci number, 2 different ways](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-04/interview-02.html)
+- [Generate the nth Fibonacci number, 2 different ways](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-04/interview-02.html)
