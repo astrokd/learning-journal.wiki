@@ -21,6 +21,7 @@
 - [Determine if a string is full of unique characters](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-34/interview-02.html)
   - [answer code: uniqueCharacters](https://github.com/astrokd/data-structures-and-algorithms/tree/master/practice/uniqueCharacters)
 - [Sum of numbers in a binary tree](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-19/interview-01.html)
+  - [answer code: sumTree](https://github.com/astrokd/data-structures-and-algorithms/tree/master/practice/sumTree)
 - [Compare two trees, return true is they have the same number of leafs](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-19/interview-02.html)
   - [answer code: compareLeafs](https://github.com/astrokd/data-structures-and-algorithms/tree/master/practice/compareLeafs)
 - [Max stack. Write a method that returns the “biggest” element in a stack](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-14/interview-01.html)
