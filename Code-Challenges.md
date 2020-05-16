@@ -5,7 +5,7 @@
 
 ## Questions for codefellows JS 401
 - [Design a system to track browser navigation history](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-41/interview-01.html)
-  - [answer code: 41WhiteBoard](https://github.com/astrokd/data-structures-and-algorithms/tree/master/challenges/whiteboarding/41WhiteBoard)
+  - [whiteboarding answer: 41WhiteBoard](https://github.com/astrokd/data-structures-and-algorithms/tree/master/challenges/whiteboarding/41WhiteBoard)
 - [Identify anagrams](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-41/interview-02.html)
   - [answer code: checkAnagrams](https://github.com/astrokd/data-structures-and-algorithms/tree/master/practice/checkAnagrams)
 - [Reverse a string, three different ways](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-42/interview-01.html)
