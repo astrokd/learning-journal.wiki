@@ -16,6 +16,7 @@
 - [Estimate water usage for a given sprinkler system](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-43/interview-01.html)
 - [Convert a year to Roman Numerals](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-43/interview-02.html)
   - [answer code: getRomanNumeral](https://github.com/astrokd/data-structures-and-algorithms/tree/master/practice/getRomanNumeral)
+  - [whiteboarding answer: Challenge43](https://github.com/astrokd/data-structures-and-algorithms/blob/master/challenges/whiteboarding/Challenge43.md)
 - [Rotate a matrix](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-44/interview-01.html)
 - [Find the largest product possible of 3 integers from within a list](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-44/interview-02.html)
   - [answer code: highestProduct](https://github.com/astrokd/data-structures-and-algorithms/tree/master/practice/highestProduct)
