@@ -5,13 +5,14 @@
 
 ## Questions for codefellows JS 401
 - [Design a system to track browser navigation history](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-41/interview-01.html)
-  - [answer code: ](https://github.com/astrokd/data-structures-and-algorithms/tree/master/challenges/whiteboarding/41WhiteBoard)
+  - [answer code: 41WhiteBoard](https://github.com/astrokd/data-structures-and-algorithms/tree/master/challenges/whiteboarding/41WhiteBoard)
 - [Identify anagrams](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-41/interview-02.html)
   - [answer code: checkAnagrams](https://github.com/astrokd/data-structures-and-algorithms/tree/master/practice/checkAnagrams)
 - [Reverse a string, three different ways](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-42/interview-01.html)
   - [answer code: reverseString3ways](https://github.com/astrokd/data-structures-and-algorithms/tree/master/practice/reverseString3ways)
 - [Sanitize spaces in a URL](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-42/interview-02.html)
   - [answer code: sanitizeURL](https://github.com/astrokd/data-structures-and-algorithms/tree/master/practice/sanitizeURL)
+  - [whiteboarding answer: Chall42](https://github.com/astrokd/data-structures-and-algorithms/blob/master/challenges/whiteboarding/Chall42.md)
 - [Estimate water usage for a given sprinkler system](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-43/interview-01.html)
 - [Convert a year to Roman Numerals](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-43/interview-02.html)
   - [answer code: getRomanNumeral](https://github.com/astrokd/data-structures-and-algorithms/tree/master/practice/getRomanNumeral)
