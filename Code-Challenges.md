@@ -21,6 +21,7 @@
 - [Determine the most common word in a book](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-34/interview-01.html)
 - [Determine if a string is full of unique characters](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-34/interview-02.html)
   - [answer code: uniqueCharacters](https://github.com/astrokd/data-structures-and-algorithms/tree/master/practice/uniqueCharacters)
+  - [answer code: chall34](https://github.com/astrokd/data-structures-and-algorithms/blob/master/challenges/whiteboarding/chall34/call34.js)
 - [Sum of numbers in a binary tree](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-19/interview-01.html)
   - [answer code: sumTree](https://github.com/astrokd/data-structures-and-algorithms/tree/master/practice/sumTree)
 - [Compare two trees, return true is they have the same number of leafs](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-19/interview-02.html)
